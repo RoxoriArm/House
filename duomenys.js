@@ -1,6 +1,6 @@
 // Sugeneruota automatiskai. Ranka neredaguoti.
 window.DUOMENYS = {
- "atnaujinta": "2026-12-22 19:18",
+ "atnaujinta": "2026-12-22 20:21",
  "kriterijai": {
   "biudzetas": 200000,
   "min_plotas": 90,
@@ -27,7 +27,7 @@ window.DUOMENYS = {
   "atmesta": 323,
   "patikrinti": 3,
   "telpa_i_biudzeta": 200,
-  "uzklausu": 0,
+  "uzklausu": 84,
   "nauji": 99,
   "nauji_si_karta": 99,
   "atpigo": 4,
@@ -42,61 +42,9 @@ window.DUOMENYS = {
    "rasta": 17,
    "skaityta": "2026-12-22"
   },
-  "rinka_lt": {
-   "statusas": "is atminties",
-   "rasta": 42,
-   "amzius_val": 2.2,
-   "buvo": 42
-  },
-  "capital_lt": {
-   "statusas": "is atminties",
-   "rasta": 61,
-   "amzius_val": 2.2,
-   "buvo": 61
-  },
-  "rutosnt_lt": {
-   "statusas": "is atminties",
-   "rasta": 120,
-   "amzius_val": 2.1,
-   "buvo": 120
-  },
-  "alio_lt": {
-   "statusas": "praleista",
-   "rasta": 0
-  },
-  "domoplius_lt": {
-   "statusas": "is atminties",
-   "rasta": 217,
-   "amzius_val": 2.2,
-   "buvo": 217
-  },
   "nekilnojamasturtas_lt": {
    "statusas": "mires",
    "rasta": 0
-  },
-  "kampas_lt": {
-   "statusas": "is atminties",
-   "rasta": 108,
-   "amzius_val": 2.2,
-   "buvo": 108
-  },
-  "inreal_lt": {
-   "statusas": "is atminties",
-   "rasta": 2,
-   "amzius_val": 2.2,
-   "buvo": 2
-  },
-  "ntportalas_lt": {
-   "statusas": "is atminties",
-   "rasta": 31,
-   "amzius_val": 2.2,
-   "buvo": 31
-  },
-  "ltestate_lt": {
-   "statusas": "is atminties",
-   "rasta": 2,
-   "amzius_val": 2.2,
-   "buvo": 2
   },
   "ober_haus_lt": {
    "statusas": "naršyklė",
@@ -151,9 +99,154 @@ window.DUOMENYS = {
    "statusas": "naršyklė",
    "rasta": 0,
    "skaityta": "2026-12-22"
+  },
+  "rinka_lt": {
+   "statusas": "veikia",
+   "rasta": 42,
+   "klaida": null,
+   "truko_s": 16.4,
+   "uzklausu": 3,
+   "buvo": 42
+  },
+  "capital_lt": {
+   "statusas": "veikia",
+   "rasta": 61,
+   "klaida": null,
+   "truko_s": 18.0,
+   "uzklausu": 14,
+   "buvo": 61
+  },
+  "rutosnt_lt": {
+   "statusas": "veikia",
+   "rasta": 120,
+   "klaida": "HTTP 404",
+   "truko_s": 157.6,
+   "uzklausu": 12,
+   "buvo": 120
+  },
+  "alio_lt": {
+   "statusas": "veikia",
+   "rasta": 0,
+   "klaida": "Cloudflare issukis (403)",
+   "truko_s": 1.2,
+   "uzklausu": 2,
+   "buvo": 191
+  },
+  "domoplius_lt": {
+   "statusas": "veikia",
+   "rasta": 217,
+   "klaida": null,
+   "truko_s": 77.3,
+   "uzklausu": 34,
+   "buvo": 217
+  },
+  "kampas_lt": {
+   "statusas": "veikia",
+   "rasta": 108,
+   "klaida": null,
+   "truko_s": 15.0,
+   "uzklausu": 14,
+   "buvo": 108
+  },
+  "inreal_lt": {
+   "statusas": "veikia",
+   "rasta": 2,
+   "klaida": null,
+   "truko_s": 2.9,
+   "uzklausu": 2,
+   "buvo": 2
+  },
+  "ntportalas_lt": {
+   "statusas": "veikia",
+   "rasta": 31,
+   "klaida": null,
+   "truko_s": 12.7,
+   "uzklausu": 2,
+   "buvo": 31
+  },
+  "ltestate_lt": {
+   "statusas": "veikia",
+   "rasta": 2,
+   "klaida": null,
+   "truko_s": 2.6,
+   "uzklausu": 1,
+   "buvo": 2
   }
  },
- "tinklo_sveikata": {},
+ "tinklo_sveikata": {
+  "rinka.lt": {
+   "uzklausu": 3,
+   "klaidu": 0,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": null,
+   "tinkle_s": 14.77
+  },
+  "capital.lt": {
+   "uzklausu": 14,
+   "klaidu": 0,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": null,
+   "tinkle_s": 7.35
+  },
+  "rutosnt.lt": {
+   "uzklausu": 12,
+   "klaidu": 1,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": "HTTP 404",
+   "tinkle_s": 47.57
+  },
+  "alio.lt": {
+   "uzklausu": 2,
+   "klaidu": 2,
+   "is_eiles": 2,
+   "busena": "veikia",
+   "paskutine_klaida": "Cloudflare issukis (403)",
+   "tinkle_s": 0.42
+  },
+  "domoplius.lt": {
+   "uzklausu": 34,
+   "klaidu": 0,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": null,
+   "tinkle_s": 50.79
+  },
+  "kampas.lt": {
+   "uzklausu": 14,
+   "klaidu": 0,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": null,
+   "tinkle_s": 4.43
+  },
+  "inreal.lt": {
+   "uzklausu": 2,
+   "klaidu": 0,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": null,
+   "tinkle_s": 2.06
+  },
+  "ntportalas.lt": {
+   "uzklausu": 2,
+   "klaidu": 0,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": null,
+   "tinkle_s": 2.72
+  },
+  "ltestate.lt": {
+   "uzklausu": 1,
+   "klaidu": 0,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": null,
+   "tinkle_s": 2.62
+  }
+ },
  "skelbimai": [
   {
    "id": "aruodas-1804332",
