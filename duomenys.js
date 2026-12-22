@@ -1,6 +1,6 @@
 // Sugeneruota automatiskai. Ranka neredaguoti.
 window.DUOMENYS = {
- "atnaujinta": "2026-12-22 20:21",
+ "atnaujinta": "2026-12-22 21:18",
  "kriterijai": {
   "biudzetas": 200000,
   "min_plotas": 90,
@@ -32,6 +32,8 @@ window.DUOMENYS = {
   "nauji_si_karta": 99,
   "atpigo": 4,
   "pabrango": 4,
+  "atpigo_zyma": 4,
+  "pabrango_zyma": 4,
   "dinge": 98,
   "uzsaldyta": 40,
   "neatnaujinta": 0
@@ -104,7 +106,7 @@ window.DUOMENYS = {
    "statusas": "veikia",
    "rasta": 42,
    "klaida": null,
-   "truko_s": 16.4,
+   "truko_s": 25.0,
    "uzklausu": 3,
    "buvo": 42
   },
@@ -112,7 +114,7 @@ window.DUOMENYS = {
    "statusas": "veikia",
    "rasta": 61,
    "klaida": null,
-   "truko_s": 18.0,
+   "truko_s": 25.0,
    "uzklausu": 14,
    "buvo": 61
   },
@@ -120,7 +122,7 @@ window.DUOMENYS = {
    "statusas": "veikia",
    "rasta": 120,
    "klaida": "HTTP 404",
-   "truko_s": 157.6,
+   "truko_s": 156.5,
    "uzklausu": 12,
    "buvo": 120
   },
@@ -128,7 +130,7 @@ window.DUOMENYS = {
    "statusas": "veikia",
    "rasta": 0,
    "klaida": "Cloudflare issukis (403)",
-   "truko_s": 1.2,
+   "truko_s": 2.7,
    "uzklausu": 2,
    "buvo": 191
   },
@@ -136,7 +138,7 @@ window.DUOMENYS = {
    "statusas": "veikia",
    "rasta": 217,
    "klaida": null,
-   "truko_s": 77.3,
+   "truko_s": 79.5,
    "uzklausu": 34,
    "buvo": 217
   },
@@ -144,7 +146,7 @@ window.DUOMENYS = {
    "statusas": "veikia",
    "rasta": 108,
    "klaida": null,
-   "truko_s": 15.0,
+   "truko_s": 20.9,
    "uzklausu": 14,
    "buvo": 108
   },
@@ -152,7 +154,7 @@ window.DUOMENYS = {
    "statusas": "veikia",
    "rasta": 2,
    "klaida": null,
-   "truko_s": 2.9,
+   "truko_s": 4.8,
    "uzklausu": 2,
    "buvo": 2
   },
@@ -160,7 +162,7 @@ window.DUOMENYS = {
    "statusas": "veikia",
    "rasta": 31,
    "klaida": null,
-   "truko_s": 12.7,
+   "truko_s": 14.5,
    "uzklausu": 2,
    "buvo": 31
   },
@@ -168,7 +170,7 @@ window.DUOMENYS = {
    "statusas": "veikia",
    "rasta": 2,
    "klaida": null,
-   "truko_s": 2.6,
+   "truko_s": 2.9,
    "uzklausu": 1,
    "buvo": 2
   }
@@ -180,7 +182,7 @@ window.DUOMENYS = {
    "is_eiles": 0,
    "busena": "veikia",
    "paskutine_klaida": null,
-   "tinkle_s": 14.77
+   "tinkle_s": 23.27
   },
   "capital.lt": {
    "uzklausu": 14,
@@ -188,7 +190,7 @@ window.DUOMENYS = {
    "is_eiles": 0,
    "busena": "veikia",
    "paskutine_klaida": null,
-   "tinkle_s": 7.35
+   "tinkle_s": 10.98
   },
   "rutosnt.lt": {
    "uzklausu": 12,
@@ -196,7 +198,7 @@ window.DUOMENYS = {
    "is_eiles": 0,
    "busena": "veikia",
    "paskutine_klaida": "HTTP 404",
-   "tinkle_s": 47.57
+   "tinkle_s": 46.4
   },
   "alio.lt": {
    "uzklausu": 2,
@@ -204,7 +206,7 @@ window.DUOMENYS = {
    "is_eiles": 2,
    "busena": "veikia",
    "paskutine_klaida": "Cloudflare issukis (403)",
-   "tinkle_s": 0.42
+   "tinkle_s": 1.84
   },
   "domoplius.lt": {
    "uzklausu": 34,
@@ -212,7 +214,7 @@ window.DUOMENYS = {
    "is_eiles": 0,
    "busena": "veikia",
    "paskutine_klaida": null,
-   "tinkle_s": 50.79
+   "tinkle_s": 52.75
   },
   "kampas.lt": {
    "uzklausu": 14,
@@ -220,7 +222,7 @@ window.DUOMENYS = {
    "is_eiles": 0,
    "busena": "veikia",
    "paskutine_klaida": null,
-   "tinkle_s": 4.43
+   "tinkle_s": 10.15
   },
   "inreal.lt": {
    "uzklausu": 2,
@@ -228,7 +230,7 @@ window.DUOMENYS = {
    "is_eiles": 0,
    "busena": "veikia",
    "paskutine_klaida": null,
-   "tinkle_s": 2.06
+   "tinkle_s": 3.89
   },
   "ntportalas.lt": {
    "uzklausu": 2,
@@ -236,7 +238,7 @@ window.DUOMENYS = {
    "is_eiles": 0,
    "busena": "veikia",
    "paskutine_klaida": null,
-   "tinkle_s": 2.72
+   "tinkle_s": 4.33
   },
   "ltestate.lt": {
    "uzklausu": 1,
@@ -244,7 +246,7 @@ window.DUOMENYS = {
    "is_eiles": 0,
    "busena": "veikia",
    "paskutine_klaida": null,
-   "tinkle_s": 2.62
+   "tinkle_s": 2.53
   }
  },
  "skelbimai": [
@@ -971,6 +973,7 @@ window.DUOMENYS = {
    "zyma": "PABRANGO",
    "pirma_karta": "2026-09-22",
    "sena_kaina": 130000.0,
+   "kaina_nuo": "2026-12-22",
    "kitur": [
     {
      "saltinis": "realu.lt",
@@ -2648,7 +2651,8 @@ window.DUOMENYS = {
    "data_nezinoma": true,
    "zyma": "PABRANGO",
    "pirma_karta": "2026-09-21",
-   "sena_kaina": 193000.0
+   "sena_kaina": 193000.0,
+   "kaina_nuo": "2026-12-22"
   },
   {
    "id": "domoplius-8801773",
@@ -2799,6 +2803,7 @@ window.DUOMENYS = {
    "zyma": "PABRANGO",
    "pirma_karta": "2026-09-21",
    "sena_kaina": 255000.0,
+   "kaina_nuo": "2026-12-22",
    "kitur": [
     {
      "saltinis": "kampas.lt",
@@ -6001,6 +6006,7 @@ window.DUOMENYS = {
    "zyma": "ATPIGO",
    "pirma_karta": "2026-09-21",
    "sena_kaina": 229000.0,
+   "kaina_nuo": "2026-12-22",
    "kitur": [
     {
      "saltinis": "realu.lt",
@@ -6038,6 +6044,7 @@ window.DUOMENYS = {
    "zyma": "ATPIGO",
    "pirma_karta": "2026-09-21",
    "sena_kaina": 225000.0,
+   "kaina_nuo": "2026-12-22",
    "kitur": [
     {
      "saltinis": "rutosnt.lt",
@@ -6897,7 +6904,8 @@ window.DUOMENYS = {
    "data_nezinoma": true,
    "zyma": "ATPIGO",
    "pirma_karta": "2026-09-21",
-   "sena_kaina": 70000.0
+   "sena_kaina": 70000.0,
+   "kaina_nuo": "2026-12-22"
   },
   {
    "id": "domoplius-8188774",
@@ -7410,6 +7418,7 @@ window.DUOMENYS = {
    "zyma": "ATPIGO",
    "pirma_karta": "2026-09-21",
    "sena_kaina": 250000.0,
+   "kaina_nuo": "2026-12-22",
    "kitur": [
     {
      "saltinis": "kampas.lt",
@@ -9783,7 +9792,8 @@ window.DUOMENYS = {
    "data_nezinoma": true,
    "zyma": "PABRANGO",
    "pirma_karta": "2026-09-21",
-   "sena_kaina": 200000.0
+   "sena_kaina": 200000.0,
+   "kaina_nuo": "2026-12-22"
   },
   {
    "id": "kampas-1081934",
