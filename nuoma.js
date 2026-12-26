@@ -1,6 +1,6 @@
 // Sugeneruota automatiskai. Ranka neredaguoti.
 window.NUOMA = {
- "atnaujinta": "2026-12-26 21:48",
+ "atnaujinta": "2026-12-26 22:56",
  "kriterijai": {
   "kaina_iki": 1000,
   "kambariu_nuo": 2,
@@ -22,13 +22,13 @@ window.NUOMA = {
   "Judrėnų": "D"
  },
  "statistika": {
-  "surinkta": 128,
-  "tinka": 73,
-  "atmesta": 45,
+  "surinkta": 162,
+  "tinka": 77,
+  "atmesta": 64,
   "patikrinti": 2,
-  "trys_ir_daugiau": 18,
+  "trys_ir_daugiau": 20,
   "rezervuota": 4,
-  "uzklausu": 11,
+  "uzklausu": 0,
   "nauji": 0,
   "nauji_si_karta": 0,
   "atpigo": 0,
@@ -41,40 +41,24 @@ window.NUOMA = {
  },
  "saltiniu_sveikata": {
   "domoplius_lt": {
-   "statusas": "veikia",
+   "statusas": "is atminties",
    "rasta": 93,
-   "klaida": null,
-   "truko_s": 7.8,
-   "uzklausu": 7,
+   "amzius_val": 1.1,
    "buvo": 93
   },
   "kampas_lt": {
-   "statusas": "veikia",
+   "statusas": "is atminties",
    "rasta": 35,
-   "klaida": null,
-   "truko_s": 3.4,
-   "uzklausu": 4,
+   "amzius_val": 1.1,
    "buvo": 35
-  }
- },
- "tinklo_sveikata": {
-  "domoplius.lt": {
-   "uzklausu": 7,
-   "klaidu": 0,
-   "is_eiles": 0,
-   "busena": "veikia",
-   "paskutine_klaida": null,
-   "tinkle_s": 2.92
   },
-  "kampas.lt": {
-   "uzklausu": 4,
-   "klaidu": 0,
-   "is_eiles": 0,
-   "busena": "veikia",
-   "paskutine_klaida": null,
-   "tinkle_s": 0.99
+  "realu_lt": {
+   "statusas": "naršyklė",
+   "rasta": 34,
+   "skaityta": "2026-12-26"
   }
  },
+ "tinklo_sveikata": {},
  "skelbimai": [
   {
    "id": "domoplius-8122315",
@@ -209,12 +193,46 @@ window.NUOMA = {
    "plotas": 67.0,
    "kambariai": 3,
    "aukstas": 1,
+   "aukstu": 9,
    "metai": 1971,
+   "sildymas": "Centrinis-kolektorinis",
    "nuotrauka": "https://domoplius.lt/storage/image-cache/listing-cards/8816/8816137-main-154154902-1798102784-67c05bca068f42cd-9871b4b263ca-c33990c84d1d.webp",
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
    "gyvenviete": "Debrecenas",
+   "objektas": "butas",
+   "balas": 65,
+   "data_nezinoma": true,
+   "pirma_karta": "2026-12-26",
+   "kitur": [
+    {
+     "saltinis": "realu.lt",
+     "url": "https://www.realu.lt/nuomojamas-butas-debreceno-g-debrecenas-klaipedos-m-klaipedos-m-sav-67-m2-ploto-3-kambariai-realu231230"
+    }
+   ],
+   "sujungti_id": [
+    "realu-231230"
+   ]
+  },
+  {
+   "id": "realu-171476",
+   "saltinis": "realu.lt",
+   "url": "https://www.realu.lt/nuomojamas-butas-klaipedos-m-klaipedos-m-sav-63-00-m-ploto-3-kambariai-realu171476",
+   "pavadinimas": "Klaipėdos m.",
+   "vieta": "Klaipėdos m.",
+   "kaina": 530.0,
+   "plotas": 63.0,
+   "kambariai": 3,
+   "aukstas": 1,
+   "aukstu": 9,
+   "metai": 1980,
+   "sildymas": "Centrinis-kolektorinis",
+   "nuotrauka": "https://www.realu.lt/image/cachewebp/estates/2026/04/14/estate_171476/nuomojamas-butas-klaipedos-m-klaipedos-m-sav-63-00-m-ploto-3-kambariai_10536290-crop-467x337.webp",
+   "zona": "A",
+   "zonos_aprasas": "Klaipėdos miestas",
+   "teritorija": "miestas",
+   "vietove_nepatikslinta": true,
    "objektas": "butas",
    "balas": 65,
    "data_nezinoma": true,
@@ -345,6 +363,28 @@ window.NUOMA = {
    "pirma_karta": "2026-12-26"
   },
   {
+   "id": "realu-226902",
+   "saltinis": "realu.lt",
+   "url": "https://www.realu.lt/nuomojamas-butas-taikos-pr-klaipedos-m-klaipedos-m-sav-71-m2-ploto-3-kambariai-realu226902",
+   "pavadinimas": "Taikos pr., Klaipėdos m.",
+   "vieta": "Taikos pr., Klaipėdos m.",
+   "kaina": 700.0,
+   "plotas": 71.0,
+   "kambariai": 3,
+   "aukstas": 3,
+   "aukstu": 20,
+   "metai": 2008,
+   "nuotrauka": "https://www.realu.lt/image/cachewebp/estates/2026/09/14/estate_226902/nuomojamas-butas-taikos-pr-klaipedos-m-klaipedos-m-sav-71-m2-ploto-3-kambariai_11521219-crop-467x337.webp",
+   "zona": "A",
+   "zonos_aprasas": "Klaipėdos miestas",
+   "teritorija": "miestas",
+   "vietove_nepatikslinta": true,
+   "objektas": "butas",
+   "balas": 65,
+   "data_nezinoma": true,
+   "pirma_karta": "2026-12-26"
+  },
+  {
    "id": "kampas-1074036",
    "saltinis": "kampas.lt",
    "url": "https://www.kampas.lt/skelbimai/buto-nuoma-klaipedoje-senamiestis-turgaus-g-nuomojamas-sviesus-ir-erdvus-3-kambariu-1074036",
@@ -408,6 +448,82 @@ window.NUOMA = {
    "pirma_karta": "2026-12-26"
   },
   {
+   "id": "kampas-1075189",
+   "saltinis": "kampas.lt",
+   "url": "https://www.kampas.lt/skelbimai/buto-nuoma-klaipedoje-senamiestis-vytauto-g-1075189",
+   "pavadinimas": "Klaipėda, Senamiestis, Vytauto g.",
+   "vieta": "Klaipėdos m., Senamiestis, Vytauto g.",
+   "kaina": 350.0,
+   "plotas": 44.0,
+   "kambariai": 2,
+   "aukstas": 2,
+   "aukstu": 3,
+   "metai": 1982,
+   "sildymas": "Centrinis",
+   "nuotrauka": "https://www.kampas.lt/storage/images/2026/10/01/63119971_600x450.jpg",
+   "data": "2026-12-16",
+   "zona": "A",
+   "zonos_aprasas": "Klaipėdos miestas",
+   "teritorija": "miestas",
+   "gyvenviete": "Senamiestis",
+   "objektas": "butas",
+   "balas": 50,
+   "data_nezinoma": true,
+   "pirma_karta": "2026-12-26",
+   "kitur": [
+    {
+     "saltinis": "domoplius.lt",
+     "url": "https://domoplius.lt/skelbimai/2-kambariu-buto-nuoma-klaipedoje-senamiestyje-vytauto-g-8798575.html"
+    },
+    {
+     "saltinis": "realu.lt",
+     "url": "https://www.realu.lt/nuomojamas-butas-vytauto-g-senamiestis-klaipedos-m-klaipedos-m-sav-44-m-ploto-2-kambariai-realu228801"
+    }
+   ],
+   "sujungti_id": [
+    "domoplius-8798575",
+    "realu-228801"
+   ]
+  },
+  {
+   "id": "domoplius-8831371",
+   "saltinis": "domoplius.lt",
+   "url": "https://domoplius.lt/skelbimai/2-kambariu-buto-nuoma-klaipedoje-mazojo-kaimelio-panevezio-g-8831371.html",
+   "pavadinimas": "2 kambarių butas Klaipėdoje Mažojo kaimelio, Panevėžio g.",
+   "vieta": "Klaipėdos m., Mažojo kaimelio, Panevėžio g.",
+   "kaina": 440.0,
+   "plotas": 49.46,
+   "kambariai": 2,
+   "aukstas": 3,
+   "aukstu": 5,
+   "metai": 1982,
+   "sildymas": "Centrinis",
+   "nuotrauka": "https://domoplius.lt/storage/image-cache/listing-cards/8831/8831371-main-154034938-1797432623-2a5b89a22bbc4307-6e722a13300b-c33990c84d1d.webp",
+   "data": "2026-12-16",
+   "zona": "A",
+   "zonos_aprasas": "Klaipėdos miestas",
+   "teritorija": "miestas",
+   "gyvenviete": "Mažasis Kaimelis",
+   "objektas": "butas",
+   "balas": 50,
+   "data_nezinoma": true,
+   "pirma_karta": "2026-12-26",
+   "kitur": [
+    {
+     "saltinis": "kampas.lt",
+     "url": "https://www.kampas.lt/skelbimai/buto-nuoma-klaipedoje-trekas-panevezio-g-isnuomojamas-2-ju-kambariu-butas-bendra-1087480"
+    },
+    {
+     "saltinis": "realu.lt",
+     "url": "https://www.realu.lt/nuomojamas-butas-panevezio-g-mazojo-kaimelio-klaipedos-m-klaipedos-m-sav-49-46-m2-ploto-2-kambariai-realu239208"
+    }
+   ],
+   "sujungti_id": [
+    "kampas-1087480",
+    "realu-239208"
+   ]
+  },
+  {
    "id": "domoplius-8833570",
    "saltinis": "domoplius.lt",
    "url": "https://domoplius.lt/skelbimai/2-kambariu-buto-nuoma-klaipedoje-tauralaukyje-jaunimo-g-8833570.html",
@@ -467,36 +583,6 @@ window.NUOMA = {
    "balas": 45,
    "data_nezinoma": true,
    "pirma_karta": "2026-12-26"
-  },
-  {
-   "id": "kampas-1075189",
-   "saltinis": "kampas.lt",
-   "url": "https://www.kampas.lt/skelbimai/buto-nuoma-klaipedoje-senamiestis-vytauto-g-1075189",
-   "pavadinimas": "Klaipėda, Senamiestis, Vytauto g.",
-   "vieta": "Klaipėdos m., Senamiestis, Vytauto g.",
-   "kaina": 350.0,
-   "plotas": 44.0,
-   "kambariai": 2,
-   "aukstas": 2,
-   "aukstu": 3,
-   "nuotrauka": "https://www.kampas.lt/storage/images/2026/10/01/63119971_600x450.jpg",
-   "zona": "A",
-   "zonos_aprasas": "Klaipėdos miestas",
-   "teritorija": "miestas",
-   "gyvenviete": "Senamiestis",
-   "objektas": "butas",
-   "balas": 45,
-   "data_nezinoma": true,
-   "pirma_karta": "2026-12-26",
-   "kitur": [
-    {
-     "saltinis": "domoplius.lt",
-     "url": "https://domoplius.lt/skelbimai/2-kambariu-buto-nuoma-klaipedoje-senamiestyje-vytauto-g-8798575.html"
-    }
-   ],
-   "sujungti_id": [
-    "domoplius-8798575"
-   ]
   },
   {
    "id": "domoplius-7662181",
@@ -687,37 +773,6 @@ window.NUOMA = {
    "pirma_karta": "2026-12-26"
   },
   {
-   "id": "domoplius-8831371",
-   "saltinis": "domoplius.lt",
-   "url": "https://domoplius.lt/skelbimai/2-kambariu-buto-nuoma-klaipedoje-mazojo-kaimelio-panevezio-g-8831371.html",
-   "pavadinimas": "2 kambarių butas Klaipėdoje Mažojo kaimelio, Panevėžio g.",
-   "vieta": "Klaipėdos m., Mažojo kaimelio, Panevėžio g.",
-   "kaina": 440.0,
-   "plotas": 49.46,
-   "kambariai": 2,
-   "aukstas": 3,
-   "aukstu": 5,
-   "metai": 1982,
-   "nuotrauka": "https://domoplius.lt/storage/image-cache/listing-cards/8831/8831371-main-154034938-1797432623-2a5b89a22bbc4307-6e722a13300b-c33990c84d1d.webp",
-   "zona": "A",
-   "zonos_aprasas": "Klaipėdos miestas",
-   "teritorija": "miestas",
-   "gyvenviete": "Mažasis Kaimelis",
-   "objektas": "butas",
-   "balas": 45,
-   "data_nezinoma": true,
-   "pirma_karta": "2026-12-26",
-   "kitur": [
-    {
-     "saltinis": "kampas.lt",
-     "url": "https://www.kampas.lt/skelbimai/buto-nuoma-klaipedoje-trekas-panevezio-g-isnuomojamas-2-ju-kambariu-butas-bendra-1087480"
-    }
-   ],
-   "sujungti_id": [
-    "kampas-1087480"
-   ]
-  },
-  {
    "id": "domoplius-8314447",
    "saltinis": "domoplius.lt",
    "url": "https://domoplius.lt/skelbimai/2-kambariu-buto-nuoma-klaipedoje-mazojo-kaimelio-kupiskio-g-8314447.html",
@@ -769,6 +824,7 @@ window.NUOMA = {
    "kambariai": 2,
    "aukstu": 2,
    "metai": 1970,
+   "sildymas": "Dujinis",
    "nuotrauka": "https://domoplius.lt/storage/image-cache/listing-cards/8793/8793607-main-154237807-1798114793-edbcdb1d2c04a1d6-6f2baefe90aa-c33990c84d1d.webp",
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
@@ -780,11 +836,16 @@ window.NUOMA = {
    "pirma_karta": "2026-12-26",
    "kitur": [
     {
+     "saltinis": "realu.lt",
+     "url": "https://www.realu.lt/nuomojamas-namas-putinu-g-misko-klaipedos-m-klaipedos-m-sav-62-m-ploto-2-kambariai-realu175647"
+    },
+    {
      "saltinis": "kampas.lt",
      "url": "https://www.kampas.lt/skelbimai/namo-nuoma-klaipedoje-miskas-putinu-g-prie-kar-kar-parko-nuomojamas-gyvenamojo-namo-1017774"
     }
    ],
    "sujungti_id": [
+    "realu-175647",
     "kampas-1017774"
    ]
   },
@@ -827,7 +888,16 @@ window.NUOMA = {
    "objektas": "butas",
    "balas": 45,
    "data_nezinoma": true,
-   "pirma_karta": "2026-12-26"
+   "pirma_karta": "2026-12-26",
+   "kitur": [
+    {
+     "saltinis": "realu.lt",
+     "url": "https://www.realu.lt/nuomojamas-butas-veterinarijos-g-mazojo-kaimelio-klaipedos-m-klaipedos-m-sav-51-63-m2-ploto-2-kambariai-realu235374"
+    }
+   ],
+   "sujungti_id": [
+    "realu-235374"
+   ]
   },
   {
    "id": "domoplius-8278984",
@@ -1075,7 +1145,9 @@ window.NUOMA = {
    "plotas": 50.73,
    "kambariai": 2,
    "aukstas": 5,
+   "aukstu": 10,
    "metai": 1981,
+   "sildymas": "Centrinis-kolektorinis",
    "nuotrauka": "https://domoplius.lt/storage/image-cache/listing-cards/8732/8732311-main-147657412-1784725351-6bfaa2591ea6d510-3a22b28d5d56-c33990c84d1d.webp",
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
@@ -1084,7 +1156,16 @@ window.NUOMA = {
    "objektas": "butas",
    "balas": 45,
    "data_nezinoma": true,
-   "pirma_karta": "2026-12-26"
+   "pirma_karta": "2026-12-26",
+   "kitur": [
+    {
+     "saltinis": "realu.lt",
+     "url": "https://www.realu.lt/nuomojamas-butas-kretingos-g-misko-klaipedos-m-klaipedos-m-sav-50-73-m-ploto-2-kambariai-realu216452"
+    }
+   ],
+   "sujungti_id": [
+    "realu-216452"
+   ]
   },
   {
    "id": "domoplius-8810983",
@@ -1154,6 +1235,29 @@ window.NUOMA = {
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
    "gyvenviete": "Mokykla",
+   "objektas": "butas",
+   "balas": 45,
+   "data_nezinoma": true,
+   "pirma_karta": "2026-12-26"
+  },
+  {
+   "id": "realu-160486",
+   "saltinis": "realu.lt",
+   "url": "https://www.realu.lt/nuomojamas-butas-taikos-pr-baltijos-klaipedos-m-klaipedos-m-sav-47-m-ploto-2-kambariai-realu160486",
+   "pavadinimas": "Taikos pr., Baltijos, Klaipėdos m.",
+   "vieta": "Taikos pr., Baltijos, Klaipėdos m.",
+   "kaina": 500.0,
+   "plotas": 47.0,
+   "kambariai": 2,
+   "aukstas": 1,
+   "aukstu": 5,
+   "metai": 1970,
+   "sildymas": "Centrinis",
+   "nuotrauka": "https://www.realu.lt/image/cachewebp/estates/2026/01/08/estate_160486/nuomojamas-butas-taikos-pr-baltijos-klaipedos-m-klaipedos-m-sav-47-m-ploto-2-kambariai-crop-467x337.webp",
+   "zona": "A",
+   "zonos_aprasas": "Klaipėdos miestas",
+   "teritorija": "miestas",
+   "gyvenviete": "Baltija",
    "objektas": "butas",
    "balas": 45,
    "data_nezinoma": true,
@@ -1253,6 +1357,8 @@ window.NUOMA = {
    "kambariai": 2,
    "aukstas": 2,
    "aukstu": 4,
+   "metai": 2024,
+   "sildymas": "Dujinis",
    "nuotrauka": "https://i.kampas.lt/images/2026/11/03/63277115_600x450.jpg",
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
@@ -1261,7 +1367,16 @@ window.NUOMA = {
    "objektas": "butas",
    "balas": 45,
    "data_nezinoma": true,
-   "pirma_karta": "2026-12-26"
+   "pirma_karta": "2026-12-26",
+   "kitur": [
+    {
+     "saltinis": "realu.lt",
+     "url": "https://www.realu.lt/nuomojamas-butas-dovo-zauniaus-g-paupiai-klaipedos-m-klaipedos-m-sav-37-m2-ploto-2-kambariai-realu232382"
+    }
+   ],
+   "sujungti_id": [
+    "realu-232382"
+   ]
   },
   {
    "id": "domoplius-8142319",
@@ -1462,11 +1577,44 @@ window.NUOMA = {
    "kambariai": 2,
    "aukstas": 1,
    "aukstu": 2,
+   "sildymas": "Dujinis",
    "nuotrauka": "https://i.kampas.lt/images/2026/03/20/62094622_600x450.jpg",
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
    "gyvenviete": "Melnragė",
+   "objektas": "butas",
+   "balas": 45,
+   "data_nezinoma": true,
+   "pirma_karta": "2026-12-26",
+   "kitur": [
+    {
+     "saltinis": "realu.lt",
+     "url": "https://www.realu.lt/nuomojamas-butas-molo-g-melnrage-klaipedos-m-klaipedos-m-sav-40-m2-ploto-2-kambariai-realu157743"
+    }
+   ],
+   "sujungti_id": [
+    "realu-157743"
+   ]
+  },
+  {
+   "id": "realu-234615",
+   "saltinis": "realu.lt",
+   "url": "https://www.realu.lt/nuomojamas-butas-lietuvininku-a-centras-klaipedos-m-klaipedos-m-sav-53-m-ploto-2-kambariai-realu234615",
+   "pavadinimas": "Lietuvininkų a., Centras, Klaipėdos m.",
+   "vieta": "Lietuvininkų a., Centras, Klaipėdos m.",
+   "kaina": 700.0,
+   "plotas": 53.0,
+   "kambariai": 2,
+   "aukstas": 5,
+   "aukstu": 5,
+   "metai": 1959,
+   "sildymas": "Centrinis",
+   "nuotrauka": "https://www.realu.lt/image/cachewebp/estates/2026/11/24/estate_234615/nuomojamas-butas-lietuvininku-a-centras-klaipedos-m-klaipedos-m-sav-53-m-ploto-2-kambariai-crop-467x337.webp",
+   "zona": "A",
+   "zonos_aprasas": "Klaipėdos miestas",
+   "teritorija": "miestas",
+   "gyvenviete": "Centras",
    "objektas": "butas",
    "balas": 45,
    "data_nezinoma": true,
@@ -1505,6 +1653,7 @@ window.NUOMA = {
    "aukstas": 19,
    "aukstu": 34,
    "metai": 2007,
+   "sildymas": "Centrinis",
    "nuotrauka": "https://domoplius.lt/storage/image-cache/listing-cards/8821/8821402-main-154123054-1798039668-f679f4265d5d8fed-e7e8be2f30f2-c33990c84d1d.webp",
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
@@ -1518,10 +1667,15 @@ window.NUOMA = {
     {
      "saltinis": "kampas.lt",
      "url": "https://www.kampas.lt/skelbimai/buto-nuoma-klaipedoje-vetrunge-kuosu-g-viename-is-auksciausiu-klaipedos-miesto-680826"
+    },
+    {
+     "saltinis": "realu.lt",
+     "url": "https://www.realu.lt/nuomojamas-butas-kuosu-g-kauno-klaipedos-m-klaipedos-m-sav-70-04-m2-ploto-2-kambariai-realu218162"
     }
    ],
    "sujungti_id": [
-    "kampas-680826"
+    "kampas-680826",
+    "realu-218162"
    ]
   },
   {
@@ -1578,6 +1732,7 @@ window.NUOMA = {
    "aukstas": 3,
    "aukstu": 5,
    "metai": 1992,
+   "sildymas": "Centrinis",
    "nuotrauka": "https://domoplius.lt/storage/image-cache/listing-cards/8828/8828539-main-153884491-1796742204-58ad2c8d7bab373e-2845bf77b4db-c33990c84d1d.webp",
    "rezervuota": true,
    "zona": "A",
@@ -1592,10 +1747,15 @@ window.NUOMA = {
     {
      "saltinis": "kampas.lt",
      "url": "https://www.kampas.lt/skelbimai/buto-nuoma-klaipedoje-zvejybos-uostas-minijos-g-klaipedoje-minijos-g-isnuomojamas-1086336"
+    },
+    {
+     "saltinis": "realu.lt",
+     "url": "https://www.realu.lt/nuomojamas-butas-minijos-g-zvejybos-uostas-klaipedos-m-klaipedos-m-sav-76-72-m-ploto-3-kambariai-realu236044"
     }
    ],
    "sujungti_id": [
-    "kampas-1086336"
+    "kampas-1086336",
+    "realu-236044"
    ]
   },
   {
@@ -1631,6 +1791,8 @@ window.NUOMA = {
    "kambariai": 2,
    "aukstas": 2,
    "aukstu": 4,
+   "metai": 1965,
+   "sildymas": "Centrinis",
    "nuotrauka": "https://www.kampas.lt/storage/images/2026/08/28/62942287_600x450.jpg",
    "rezervuota": true,
    "zona": "A",
@@ -1645,10 +1807,15 @@ window.NUOMA = {
     {
      "saltinis": "domoplius.lt",
      "url": "https://domoplius.lt/skelbimai/2-kambariu-buto-nuoma-klaipedoje-centre-danes-g-8783707.html"
+    },
+    {
+     "saltinis": "realu.lt",
+     "url": "https://www.realu.lt/nuomojamas-butas-danes-g-centras-klaipedos-m-klaipedos-m-sav-43-00-m-ploto-2-kambariai-realu224851"
     }
    ],
    "sujungti_id": [
-    "domoplius-8783707"
+    "domoplius-8783707",
+    "realu-224851"
    ]
   },
   {
