@@ -2385,6 +2385,28 @@ document.getElementById("sparcios").addEventListener("click", function(e){
     '<tr><td>Duomenų apie šaltinius nėra</td></tr>';
 })();
 
+// Antrastes galas: kurie saltiniai si karta neatsake ir kiek ju skelbimu
+// rodoma is ankstesnio karto. Tycia isjungti ar neskaitomi saltiniai
+// (svetaine draudzia, pvz. capital.lt) cia neminimi - jie ne "neatsake".
+function neatsakeTekstas(){
+  var st = D.statistika || {}, sv = D.saltiniu_sveikata || {};
+  var n = +st.neatnaujinta || 0;
+  if (!n || !D.neveike) return "";
+  var tycia = {};
+  Object.keys(sv).forEach(function(k){
+    var b = (sv[k] || {}).statusas;
+    if (b === "draudziama" || b === "isjungtas" || b === "mires")
+      tycia[k.replace(/_lt$/, ".lt").replace(/_/g, "-")] = true;
+  });
+  var kas = D.neveike.filter(function(v){ return !tycia[v]; });
+  var d = n % 10, dd = n % 100;
+  var kaip = (d === 1 && dd !== 11) ? "rodomas neatnaujintas"
+           : (d === 0 || (dd >= 11 && dd <= 19)) ? "rodoma neatnaujintų"
+           : "rodomi neatnaujinti";
+  return " · " + (kas.length ? esc(kas.join(", ")) + " neatsakė, " : "") +
+         esc(n) + " " + namu(n) + " " + kaip;
+}
+
 // Antrasteje du gabalai: pirmas matomas visada, antras telefone
 // paslepiamas (.metaIlgas) - kitaip vien antraste suvalgo pusę ekrano.
 var antrastesHtml =
@@ -2396,9 +2418,7 @@ var antrastesHtml =
   '</span>' +
   (D.statistika && D.statistika.nauji
     ? " · " + esc(D.statistika.nauji) + " nauji" : "") +
-  (D.statistika && D.statistika.neatnaujinta && D.neveike
-    ? " · " + esc(D.neveike.join(", ")) + " neatsakė, " +
-      esc(D.statistika.neatnaujinta) + " namai rodomi neatnaujinti" : "");
+  neatsakeTekstas();
 
 // Nuomos skilties antraste: tie patys du gabalai, tik savi kriterijai.
 function nuomosAntraste(){
@@ -2410,9 +2430,7 @@ function nuomosAntraste(){
       " · nuo " + esc(KAMB_ZEMIAUSIAI) + " kambarių" +
     '</span>' +
     (st.nauji ? " · " + esc(st.nauji) + " nauji" : "") +
-    (st.neatnaujinta && D.neveike
-      ? " · " + esc(D.neveike.join(", ")) + " neatsakė, " +
-        esc(st.neatnaujinta) + " skelbimai rodomi neatnaujinti" : "");
+    neatsakeTekstas();
 }
 if (REZ_NUOMA) antrastesHtml = nuomosAntraste();
 document.getElementById("antraste").innerHTML = antrastesHtml;
