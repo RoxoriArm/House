@@ -1,6 +1,6 @@
 // Sugeneruota automatiskai. Ranka neredaguoti.
 window.DUOMENYS = {
- "atnaujinta": "2026-12-26 15:20",
+ "atnaujinta": "2026-12-26 21:45",
  "kriterijai": {
   "biudzetas": 200000,
   "min_plotas": 90,
@@ -22,21 +22,21 @@ window.DUOMENYS = {
   "Judrėnų": "D"
  },
  "statistika": {
-  "surinkta": 828,
+  "surinkta": 767,
   "tinka": 331,
-  "atmesta": 321,
+  "atmesta": 273,
   "patikrinti": 3,
   "telpa_i_biudzeta": 197,
-  "uzklausu": 0,
-  "nauji": 97,
-  "nauji_si_karta": 1,
+  "uzklausu": 70,
+  "nauji": 96,
+  "nauji_si_karta": 0,
   "atpigo": 0,
   "pabrango": 1,
   "atpigo_zyma": 4,
   "pabrango_zyma": 5,
-  "dinge": 2,
+  "dinge": 1,
   "uzsaldyta": 40,
-  "neatnaujinta": 0
+  "neatnaujinta": 1
  },
  "saltiniu_sveikata": {
   "aruodas_lt": {
@@ -44,61 +44,13 @@ window.DUOMENYS = {
    "rasta": 17,
    "skaityta": "2026-12-22"
   },
-  "rinka_lt": {
-   "statusas": "is atminties",
-   "rasta": 42,
-   "amzius_val": 0.1,
-   "buvo": 42
-  },
   "capital_lt": {
-   "statusas": "is atminties",
-   "rasta": 61,
-   "amzius_val": 0.1,
-   "buvo": 61
-  },
-  "rutosnt_lt": {
-   "statusas": "is atminties",
-   "rasta": 120,
-   "amzius_val": 0.1,
-   "buvo": 120
-  },
-  "alio_lt": {
-   "statusas": "praleista",
+   "statusas": "draudziama",
    "rasta": 0
-  },
-  "domoplius_lt": {
-   "statusas": "is atminties",
-   "rasta": 216,
-   "amzius_val": 0.1,
-   "buvo": 216
   },
   "nekilnojamasturtas_lt": {
    "statusas": "mires",
    "rasta": 0
-  },
-  "kampas_lt": {
-   "statusas": "is atminties",
-   "rasta": 108,
-   "amzius_val": 0.1,
-   "buvo": 108
-  },
-  "inreal_lt": {
-   "statusas": "is atminties",
-   "rasta": 2,
-   "amzius_val": 0.1,
-   "buvo": 2
-  },
-  "ntportalas_lt": {
-   "statusas": "is atminties",
-   "rasta": 31,
-   "amzius_val": 0.1,
-   "buvo": 31
-  },
-  "ltestate_lt": {
-   "statusas": "is atminties",
-   "rasta": 2,
-   "amzius_val": 0.1,
-   "buvo": 2
   },
   "ober_haus_lt": {
    "statusas": "naršyklė",
@@ -153,9 +105,138 @@ window.DUOMENYS = {
    "statusas": "naršyklė",
    "rasta": 0,
    "skaityta": "2026-12-26"
+  },
+  "rinka_lt": {
+   "statusas": "veikia",
+   "rasta": 42,
+   "klaida": null,
+   "truko_s": 2.9,
+   "uzklausu": 3,
+   "buvo": 42
+  },
+  "rutosnt_lt": {
+   "statusas": "veikia",
+   "rasta": 120,
+   "klaida": "HTTP 404",
+   "truko_s": 155.3,
+   "uzklausu": 12,
+   "buvo": 120
+  },
+  "alio_lt": {
+   "statusas": "veikia",
+   "rasta": 0,
+   "klaida": "Cloudflare issukis (403)",
+   "truko_s": 1.1,
+   "uzklausu": 2,
+   "buvo": 191
+  },
+  "domoplius_lt": {
+   "statusas": "veikia",
+   "rasta": 216,
+   "klaida": null,
+   "truko_s": 73.0,
+   "uzklausu": 34,
+   "buvo": 216
+  },
+  "kampas_lt": {
+   "statusas": "veikia",
+   "rasta": 108,
+   "klaida": null,
+   "truko_s": 14.2,
+   "uzklausu": 14,
+   "buvo": 108
+  },
+  "inreal_lt": {
+   "statusas": "veikia",
+   "rasta": 2,
+   "klaida": null,
+   "truko_s": 3.1,
+   "uzklausu": 2,
+   "buvo": 2
+  },
+  "ntportalas_lt": {
+   "statusas": "veikia",
+   "rasta": 31,
+   "klaida": null,
+   "truko_s": 12.9,
+   "uzklausu": 2,
+   "buvo": 31
+  },
+  "ltestate_lt": {
+   "statusas": "veikia",
+   "rasta": 2,
+   "klaida": null,
+   "truko_s": 0.7,
+   "uzklausu": 1,
+   "buvo": 2
   }
  },
- "tinklo_sveikata": {},
+ "tinklo_sveikata": {
+  "rinka.lt": {
+   "uzklausu": 3,
+   "klaidu": 0,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": null,
+   "tinkle_s": 1.29
+  },
+  "rutosnt.lt": {
+   "uzklausu": 12,
+   "klaidu": 1,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": "HTTP 404",
+   "tinkle_s": 45.3
+  },
+  "alio.lt": {
+   "uzklausu": 2,
+   "klaidu": 2,
+   "is_eiles": 2,
+   "busena": "veikia",
+   "paskutine_klaida": "Cloudflare issukis (403)",
+   "tinkle_s": 0.31
+  },
+  "domoplius.lt": {
+   "uzklausu": 34,
+   "klaidu": 0,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": null,
+   "tinkle_s": 46.56
+  },
+  "kampas.lt": {
+   "uzklausu": 14,
+   "klaidu": 0,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": null,
+   "tinkle_s": 3.81
+  },
+  "inreal.lt": {
+   "uzklausu": 2,
+   "klaidu": 0,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": null,
+   "tinkle_s": 2.26
+  },
+  "ntportalas.lt": {
+   "uzklausu": 2,
+   "klaidu": 0,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": null,
+   "tinkle_s": 2.91
+  },
+  "ltestate.lt": {
+   "uzklausu": 1,
+   "klaidu": 0,
+   "is_eiles": 0,
+   "busena": "veikia",
+   "paskutine_klaida": null,
+   "tinkle_s": 0.67
+  }
+ },
  "skelbimai": [
   {
    "id": "aruodas-1804332",
@@ -172,7 +253,7 @@ window.DUOMENYS = {
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
-   "vietove_nepatikslinta": true,
+   "gyvenviete": "Mokykla",
    "namo_tipas": "atskiras namas",
    "apdaila": "neirengtas",
    "irengimo_samata": 0,
@@ -197,7 +278,7 @@ window.DUOMENYS = {
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
-   "vietove_nepatikslinta": true,
+   "gyvenviete": "Mokykla",
    "namo_tipas": "atskiras namas",
    "apdaila": "nezinoma",
    "irengimo_samata": 0,
@@ -233,7 +314,7 @@ window.DUOMENYS = {
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
-   "vietove_nepatikslinta": true,
+   "gyvenviete": "Mokykla",
    "namo_tipas": "atskiras namas",
    "apdaila": "nezinoma",
    "irengimo_samata": 0,
@@ -301,7 +382,7 @@ window.DUOMENYS = {
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
-   "vietove_nepatikslinta": true,
+   "gyvenviete": "Mokykla",
    "namo_tipas": "atskiras namas",
    "apdaila": "nezinoma",
    "irengimo_samata": 0,
@@ -423,10 +504,6 @@ window.DUOMENYS = {
    "naujas_nuo": "2026-12-22",
    "kitur": [
     {
-     "saltinis": "capital.lt",
-     "url": "https://www.capital.lt/lt/parduodamas-namas-kraziu-g-23-mokyklos-klaipedoje-21268-kvm-ploto-2-aukstai-p356753"
-    },
-    {
      "saltinis": "aruodas.lt",
      "url": "https://www.aruodas.lt/namai-klaipedoje-mokyklos-mikrorajone-kraziu-g-investicinis-namas-m-namas-su-arais-2-1794011/"
     },
@@ -436,7 +513,6 @@ window.DUOMENYS = {
     }
    ],
    "sujungti_id": [
-    "capital-356753",
     "aruodas-1794011",
     "realu-232375"
    ]
@@ -491,17 +567,16 @@ window.DUOMENYS = {
    "pirma_karta": "2026-12-22"
   },
   {
-   "id": "capital-356934",
-   "saltinis": "capital.lt",
-   "url": "https://www.capital.lt/lt/parduodamas-namas-nasturtu-g-11-klausmyliu-vs-9035-kvm-ploto-2-aukstai-p356934",
-   "pavadinimas": "Klaipėdos r. sav., Klausmylių vs., Nasturtų g.",
-   "vieta": "Klaipėdos r. sav., Klausmylių vs., Nasturtų g.",
+   "id": "realu-224585",
+   "saltinis": "realu.lt",
+   "url": "https://www.realu.lt/parduodamas-namas-nasturtu-g-klausmyliu-vs-klaipedos-r-sav-90-35-m2-ploto-2-aukstai-realu224585",
+   "pavadinimas": "Nasturtų g., Klausmylių vs., Klaipėdos r. sav.",
+   "vieta": "Nasturtų g., Klausmylių vs., Klaipėdos r. sav.",
    "kaina": 169000.0,
    "plotas": 90.35,
    "sklypas": 3.3,
    "kambariai": 4.0,
    "metai": 2026.0,
-   "tipas": "Namą",
    "nuotrauka": "https://www.realu.lt/image/cachewebp/estates/2026/08/25/estate_224585/parduodamas-namas-nasturtu-g-klausmyliu-vs-klaipedos-r-sav-90-35-m2-ploto-2-aukstai_11465680-crop-467x337.webp",
    "zona": "B",
    "zonos_aprasas": "Sendvario seniūnija",
@@ -515,16 +590,7 @@ window.DUOMENYS = {
    "telpa": true,
    "balas": 80,
    "data_nezinoma": true,
-   "pirma_karta": "2026-09-21",
-   "kitur": [
-    {
-     "saltinis": "realu.lt",
-     "url": "https://www.realu.lt/parduodamas-namas-nasturtu-g-klausmyliu-vs-klaipedos-r-sav-90-35-m2-ploto-2-aukstai-realu224585"
-    }
-   ],
-   "sujungti_id": [
-    "realu-224585"
-   ]
+   "pirma_karta": "2026-09-21"
   },
   {
    "id": "realu-234727",
@@ -707,7 +773,7 @@ window.DUOMENYS = {
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
-   "vietove_nepatikslinta": true,
+   "gyvenviete": "Mokykla",
    "namo_tipas": "atskiras namas",
    "apdaila": "nezinoma",
    "irengimo_samata": 0,
@@ -795,6 +861,7 @@ window.DUOMENYS = {
    "sujungti_id": [
     "domoplius-8664175",
     "kampas-1048366",
+    "kampas-1043505",
     "inreal-78034",
     "realu-163398"
    ]
@@ -1004,7 +1071,8 @@ window.DUOMENYS = {
    ],
    "sujungti_id": [
     "domoplius-8816515",
-    "realu-187718"
+    "realu-187718",
+    "realu-176514"
    ]
   },
   {
@@ -1031,48 +1099,6 @@ window.DUOMENYS = {
    "balas": 72,
    "data_nezinoma": true,
    "pirma_karta": "2026-09-21"
-  },
-  {
-   "id": "kampas-1087841",
-   "saltinis": "kampas.lt",
-   "url": "https://www.kampas.lt/skelbimai/namas-klaipedos-rajone-radailiu-k-vainociu-g-parduodamas-12764-kv-m-namas-su-4215-1087841",
-   "pavadinimas": "Klaipėdos r. sav., Radailiai, Vainočių g.",
-   "vieta": "Klaipėdos r. sav., Radailiai, Vainočių g.",
-   "kaina": 175000.0,
-   "plotas": 127.0,
-   "sklypas": 4.21,
-   "kambariai": 5.0,
-   "metai": 2026.0,
-   "nuotrauka": "https://i.kampas.lt/images/2026/12/18/63478479_800x500.jpg",
-   "zona": "B",
-   "zonos_aprasas": "Sendvario seniūnija",
-   "teritorija": "rajonas",
-   "seniunija": "Sendvario",
-   "gyvenviete": "Radailiai",
-   "namo_tipas": "atskiras namas",
-   "apdaila": "nezinoma",
-   "irengimo_samata": 0,
-   "bendra_kaina": 175000.0,
-   "telpa": true,
-   "balas": 72,
-   "metai_nezinomi": true,
-   "data_nezinoma": true,
-   "zyma": "NAUJAS",
-   "pirma_karta": "2026-12-22",
-   "naujas_nuo": "2026-12-22",
-   "kopijos": 2,
-   "kopiju_nuorodos": [
-    "https://www.kampas.lt/skelbimai/namas-klaipedos-rajone-radailiu-k-vainociu-g-parduodamas-12764-kv-m-namas-su-4215-1087842"
-   ],
-   "kitur": [
-    {
-     "saltinis": "capital.lt",
-     "url": "https://www.capital.lt/lt/parduodamas-namas-vainociu-g-3-radailiu-k-12764-kvm-ploto-2-aukstai-p362952"
-    }
-   ],
-   "sujungti_id": [
-    "capital-362952"
-   ]
   },
   {
    "id": "realu-161791",
@@ -1313,6 +1339,9 @@ window.DUOMENYS = {
    "kopijos": 2,
    "kopiju_nuorodos": [
     "https://domoplius.lt/skelbimai/parduodamas-gyvenamasis-namas-klaipedos-r-sav-mazuriskiuose-8801812.html"
+   ],
+   "kopiju_id": [
+    "domoplius-8801812"
    ],
    "kitur": [
     {
@@ -1636,22 +1665,23 @@ window.DUOMENYS = {
    ],
    "sujungti_id": [
     "kampas-1074799",
+    "kampas-1021411",
     "aruodas-1804302",
+    "aruodas-1809314",
     "realu-228585",
     "ober_haus-12114838"
    ]
   },
   {
-   "id": "capital-298607",
-   "saltinis": "capital.lt",
-   "url": "https://www.capital.lt/lt/parduodamas-namas-versmes-g-29-ir-31-dituvos-k-19410-kvm-ploto-2-aukstai-p298607",
-   "pavadinimas": "Klaipėdos r. sav., Dituvos k., Versmės g.",
-   "vieta": "Klaipėdos r. sav., Dituvos k., Versmės g.",
+   "id": "realu-160864",
+   "saltinis": "realu.lt",
+   "url": "https://www.realu.lt/parduodamas-namas-versmes-g-dituvos-k-klaipedos-r-sav-194-1-m2-ploto-2-aukstai-realu160864",
+   "pavadinimas": "Versmės g., Dituvos k., Klaipėdos r. sav.",
+   "vieta": "Versmės g., Dituvos k., Klaipėdos r. sav.",
    "kaina": 75000.0,
    "plotas": 194.1,
    "sklypas": 80.76,
    "kambariai": 4.0,
-   "tipas": "Namą",
    "nuotrauka": "https://www.realu.lt/image/cachewebp/estates/2026/01/13/estate_160864/parduodamas-namas-klaipedos-r-sav-dituvos-k-versmes-g-194-1-m2-ploto-2-aukstai_10289770-crop-467x337.webp",
    "zona": "C",
    "zonos_aprasas": "Artimiausias rajonas",
@@ -1666,16 +1696,7 @@ window.DUOMENYS = {
    "balas": 65,
    "metai_nezinomi": true,
    "data_nezinoma": true,
-   "pirma_karta": "2026-09-21",
-   "kitur": [
-    {
-     "saltinis": "realu.lt",
-     "url": "https://www.realu.lt/parduodamas-namas-versmes-g-dituvos-k-klaipedos-r-sav-194-1-m2-ploto-2-aukstai-realu160864"
-    }
-   ],
-   "sujungti_id": [
-    "realu-160864"
-   ]
+   "pirma_karta": "2026-09-21"
   },
   {
    "id": "kampas-428750",
@@ -1793,7 +1814,7 @@ window.DUOMENYS = {
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
-   "vietove_nepatikslinta": true,
+   "gyvenviete": "Mokykla",
    "namo_tipas": "kotedžas / dalis",
    "apdaila": "nezinoma",
    "irengimo_samata": 0,
@@ -2102,6 +2123,9 @@ window.DUOMENYS = {
    "kopijos": 2,
    "kopiju_nuorodos": [
     "https://www.realu.lt/parduodamas-namas-medziu-g-jonusu-k-klaipedos-r-sav-92-35-m-ploto-4-kambariai-realu218085"
+   ],
+   "kopiju_id": [
+    "realu-218085"
    ]
   },
   {
@@ -2156,6 +2180,40 @@ window.DUOMENYS = {
    "zyma": "NAUJAS",
    "pirma_karta": "2026-12-22",
    "naujas_nuo": "2026-12-22"
+  },
+  {
+   "id": "kampas-1087841",
+   "saltinis": "kampas.lt",
+   "url": "https://www.kampas.lt/skelbimai/namas-klaipedos-rajone-radailiu-k-vainociu-g-parduodamas-12764-kv-m-namas-su-4215-1087841",
+   "pavadinimas": "Klaipėdos r. sav., Radailiai, Vainočių g.",
+   "vieta": "Klaipėdos r. sav., Radailiai, Vainočių g.",
+   "kaina": 175000.0,
+   "plotas": 127.0,
+   "sklypas": 4.21,
+   "nuotrauka": "https://i.kampas.lt/images/2026/12/18/63478479_800x500.jpg",
+   "zona": "B",
+   "zonos_aprasas": "Sendvario seniūnija",
+   "teritorija": "rajonas",
+   "seniunija": "Sendvario",
+   "gyvenviete": "Radailiai",
+   "namo_tipas": "atskiras namas",
+   "apdaila": "nezinoma",
+   "irengimo_samata": 0,
+   "bendra_kaina": 175000.0,
+   "telpa": true,
+   "balas": 65,
+   "metai_nezinomi": true,
+   "data_nezinoma": true,
+   "zyma": "NAUJAS",
+   "pirma_karta": "2026-12-22",
+   "naujas_nuo": "2026-12-22",
+   "kopijos": 2,
+   "kopiju_nuorodos": [
+    "https://www.kampas.lt/skelbimai/namas-klaipedos-rajone-radailiu-k-vainociu-g-parduodamas-12764-kv-m-namas-su-4215-1087842"
+   ],
+   "kopiju_id": [
+    "kampas-1087842"
+   ]
   },
   {
    "id": "turtovizija-4934",
@@ -2291,6 +2349,9 @@ window.DUOMENYS = {
    "kopijos": 2,
    "kopiju_nuorodos": [
     "https://domoplius.lt/skelbimai/parduodamas-gyvenamasis-namas-klaipedos-r-sav-jakuose-ramybes-g-8777332.html"
+   ],
+   "kopiju_id": [
+    "domoplius-8777332"
    ]
   },
   {
@@ -3319,9 +3380,7 @@ window.DUOMENYS = {
    "telpa": true,
    "balas": 57,
    "data_nezinoma": true,
-   "zyma": "NAUJAS",
-   "pirma_karta": "2026-12-26",
-   "naujas_nuo": "2026-12-26"
+   "pirma_karta": "2026-12-22"
   },
   {
    "id": "domoplius-8792626",
@@ -3524,17 +3583,16 @@ window.DUOMENYS = {
    "pirma_karta": "2026-12-22"
   },
   {
-   "id": "capital-305752",
-   "saltinis": "capital.lt",
-   "url": "https://www.capital.lt/lt/parduodamas-namas-zemaites-g-9-gargzduose-16593-kvm-ploto-2-aukstai-p305752",
-   "pavadinimas": "Klaipėdos r. sav., Gargždų m., Žemaitės g.",
-   "vieta": "Klaipėdos r. sav., Gargždų m., Žemaitės g.",
+   "id": "realu-170049",
+   "saltinis": "realu.lt",
+   "url": "https://www.realu.lt/parduodamas-namas-zemaites-g-gargzdu-m-klaipedos-r-sav-165-93-m2-ploto-2-aukstai-realu170049",
+   "pavadinimas": "Žemaitės g., Gargždų m., Klaipėdos r. sav.",
+   "vieta": "Žemaitės g., Gargždų m., Klaipėdos r. sav.",
    "kaina": 149900.0,
    "plotas": 165.93,
    "sklypas": 14.77,
    "kambariai": 6.0,
    "metai": 1947.0,
-   "tipas": "Namą",
    "nuotrauka": "https://www.realu.lt/image/cachewebp/estates/2026/03/30/estate_170049/parduodamas-namas-zemaites-g-gargzdu-m-klaipedos-r-sav-165-93-m2-ploto-2-aukstai_11269472-crop-467x337.webp",
    "zona": "C",
    "zonos_aprasas": "Artimiausias rajonas",
@@ -3549,16 +3607,7 @@ window.DUOMENYS = {
    "telpa": true,
    "balas": 57,
    "data_nezinoma": true,
-   "pirma_karta": "2026-09-21",
-   "kitur": [
-    {
-     "saltinis": "realu.lt",
-     "url": "https://www.realu.lt/parduodamas-namas-zemaites-g-gargzdu-m-klaipedos-r-sav-165-93-m2-ploto-2-aukstai-realu170049"
-    }
-   ],
-   "sujungti_id": [
-    "realu-170049"
-   ]
+   "pirma_karta": "2026-09-21"
   },
   {
    "id": "realu-162537",
@@ -3936,6 +3985,9 @@ window.DUOMENYS = {
    "kopijos": 2,
    "kopiju_nuorodos": [
     "https://www.rinka.lt/skelbimas/parduodamas-gyvenamasis-namas-su-852a-sklypu-tauralaukyje-id-5045607"
+   ],
+   "kopiju_id": [
+    "rinka-5045607"
    ]
   },
   {
@@ -4003,7 +4055,7 @@ window.DUOMENYS = {
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
-   "vietove_nepatikslinta": true,
+   "gyvenviete": "Trekas",
    "namo_tipas": "atskiras namas",
    "apdaila": "irengtas",
    "irengimo_samata": 0,
@@ -4679,7 +4731,6 @@ window.DUOMENYS = {
    "kaina": 46000.0,
    "plotas": 159.0,
    "sklypas": 12.0,
-   "metai": 2013.0,
    "nuotrauka": "https://i.kampas.lt/images/2026/12/14/63460854_800x500.jpg",
    "zona": "C",
    "zonos_aprasas": "Artimiausias rajonas",
@@ -4696,16 +4747,7 @@ window.DUOMENYS = {
    "data_nezinoma": true,
    "zyma": "NAUJAS",
    "pirma_karta": "2026-12-22",
-   "naujas_nuo": "2026-12-22",
-   "kitur": [
-    {
-     "saltinis": "capital.lt",
-     "url": "https://www.capital.lt/lt/parduodamas-namas-kedru-g-13-vaiteliu-k-15900-kvm-ploto-p359768"
-    }
-   ],
-   "sujungti_id": [
-    "capital-359768"
-   ]
+   "naujas_nuo": "2026-12-22"
   },
   {
    "id": "realu-113217",
@@ -5183,6 +5225,9 @@ window.DUOMENYS = {
    "kopijos": 2,
    "kopiju_nuorodos": [
     "https://domoplius.lt/skelbimai/parduodamas-gyvenamasis-namas-klaipedos-r-sav-gargzduose-j-basanaviciaus-g-8812120.html"
+   ],
+   "kopiju_id": [
+    "domoplius-8812120"
    ]
   },
   {
@@ -5315,6 +5360,9 @@ window.DUOMENYS = {
    "kopijos": 2,
    "kopiju_nuorodos": [
     "https://www.kampas.lt/skelbimai/namas-klaipedoje-vetrunge-geliu-g-1033922"
+   ],
+   "kopiju_id": [
+    "kampas-1033922"
    ]
   },
   {
@@ -6300,16 +6348,11 @@ window.DUOMENYS = {
    "naujas_nuo": "2026-12-22",
    "kitur": [
     {
-     "saltinis": "capital.lt",
-     "url": "https://www.capital.lt/lt/parduodamas-namas-bitkalnio-g-3-klemiskes-ii-k-9051-kvm-ploto-1-aukstai-p322149"
-    },
-    {
      "saltinis": "realu.lt",
      "url": "https://www.realu.lt/parduodamas-namas-bitkalnio-g-klemiskes-ii-k-klaipedos-r-sav-90-51-m2-ploto-1-aukstai-realu222345"
     }
    ],
    "sujungti_id": [
-    "capital-322149",
     "realu-222345"
    ]
   },
@@ -6521,7 +6564,8 @@ window.DUOMENYS = {
    "balas": 42,
    "data_nezinoma": true,
    "pirma_karta": "2026-09-28",
-   "naujas_nuo": "2026-09-28"
+   "naujas_nuo": "2026-09-28",
+   "neatnaujinta": "2026-12-22"
   },
   {
    "id": "realu-170025",
@@ -7205,7 +7249,7 @@ window.DUOMENYS = {
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
-   "vietove_nepatikslinta": true,
+   "gyvenviete": "Mokykla",
    "namo_tipas": "kotedžas / dalis",
    "apdaila": "nezinoma",
    "irengimo_samata": 0,
@@ -8331,7 +8375,8 @@ window.DUOMENYS = {
     }
    ],
    "sujungti_id": [
-    "realu-235982"
+    "realu-235982",
+    "realu-232428"
    ]
   },
   {
@@ -8613,16 +8658,11 @@ window.DUOMENYS = {
    "naujas_nuo": "2026-12-22",
    "kitur": [
     {
-     "saltinis": "capital.lt",
-     "url": "https://www.capital.lt/lt/parduodamas-namas-svenceles-g-50-svenceles-k-13002-kvm-ploto-p357994"
-    },
-    {
      "saltinis": "realu.lt",
      "url": "https://www.realu.lt/parduodamas-namas-svenceles-g-svenceles-k-klaipedos-r-sav-130-02-m2-ploto-realu230005"
     }
    ],
    "sujungti_id": [
-    "capital-357994",
     "realu-230005"
    ]
   },
@@ -9073,17 +9113,12 @@ window.DUOMENYS = {
      "url": "https://www.kampas.lt/skelbimai/namas-klaipedos-rajone-slapsiles-k-lasu-g-________________________-salia-klaipedos-1084323"
     },
     {
-     "saltinis": "capital.lt",
-     "url": "https://www.capital.lt/lt/parduodamas-namas-lasu-g-6-slapsiles-k-25130-kvm-ploto-2-aukstai-p321720"
-    },
-    {
      "saltinis": "realu.lt",
      "url": "https://www.realu.lt/parduodamas-namas-lasu-g-slapsiles-k-klaipedos-r-sav-251-3-m2-ploto-2-aukstai-realu176496"
     }
    ],
    "sujungti_id": [
     "kampas-1084323",
-    "capital-321720",
     "realu-176496"
    ]
   },
@@ -9769,17 +9804,16 @@ window.DUOMENYS = {
    "naujas_nuo": "2026-12-22"
   },
   {
-   "id": "capital-305801",
-   "saltinis": "capital.lt",
-   "url": "https://www.capital.lt/lt/parduodamas-namas-uosiu-g-drevernos-k-9639-kvm-ploto-2-aukstai-p305801",
-   "pavadinimas": "Klaipėdos r. sav., Drevernos k., Uosių g.",
-   "vieta": "Klaipėdos r. sav., Drevernos k., Uosių g.",
+   "id": "realu-170089",
+   "saltinis": "realu.lt",
+   "url": "https://www.realu.lt/parduodamas-namas-uosiu-g-drevernos-k-klaipedos-r-sav-96-39-m2-ploto-2-aukstai-realu170089",
+   "pavadinimas": "Uosių g., Drevernos k., Klaipėdos r. sav.",
+   "vieta": "Uosių g., Drevernos k., Klaipėdos r. sav.",
    "kaina": 210000.0,
    "plotas": 96.39,
    "sklypas": 17.36,
    "kambariai": 4.0,
    "metai": 1910.0,
-   "tipas": "Namą",
    "nuotrauka": "https://www.realu.lt/image/cachewebp/estates/2026/03/30/estate_170089/parduodamas-namas-uosiu-g-drevernos-k-klaipedos-r-sav-96-39-m2-ploto-2-aukstai_10499349-crop-467x337.webp",
    "zona": "D",
    "zonos_aprasas": "Tolimesnis rajonas",
@@ -9793,16 +9827,7 @@ window.DUOMENYS = {
    "bendra_kaina": 210000.0,
    "balas": 17,
    "data_nezinoma": true,
-   "pirma_karta": "2026-09-21",
-   "kitur": [
-    {
-     "saltinis": "realu.lt",
-     "url": "https://www.realu.lt/parduodamas-namas-uosiu-g-drevernos-k-klaipedos-r-sav-96-39-m2-ploto-2-aukstai-realu170089"
-    }
-   ],
-   "sujungti_id": [
-    "realu-170089"
-   ]
+   "pirma_karta": "2026-09-21"
   },
   {
    "id": "realu-126546",
@@ -9986,16 +10011,11 @@ window.DUOMENYS = {
    "naujas_nuo": "2026-12-22",
    "kitur": [
     {
-     "saltinis": "capital.lt",
-     "url": "https://www.capital.lt/lt/parduodamas-namas-drukiu-g-21-drukiu-k-13781-kvm-ploto-2-aukstai-p358855"
-    },
-    {
      "saltinis": "realu.lt",
      "url": "https://www.realu.lt/parduodamas-namas-drukiu-g-drukiu-k-klaipedos-r-sav-137-81-m2-ploto-2-aukstai-realu232139"
     }
    ],
    "sujungti_id": [
-    "capital-358855",
     "realu-232139"
    ]
   },
@@ -10113,39 +10133,10 @@ window.DUOMENYS = {
    "data_nezinoma": true,
    "pirma_karta": "2026-12-22",
    "dinge": "2026-12-26"
-  },
-  {
-   "id": "realu-113253",
-   "saltinis": "realu.lt",
-   "url": "https://www.realu.lt/parduodamas-namas-sakiniu-k-klaipedos-r-sav-160-m2-ploto-2-aukstai-realu113253",
-   "pavadinimas": "Šakinių k., Klaipėdos r. sav.",
-   "vieta": "Šakinių k., Klaipėdos r. sav.",
-   "kaina": 99000.0,
-   "plotas": 160.0,
-   "kambariai": 4.0,
-   "metai": 2007.0,
-   "nuotrauka": "https://www.realu.lt/image/cachewebp/estates/2024/12/05/estate_113253/parduodamas-namas-sakiniu-k-klaipedos-r-sav-160-m2-ploto-2-aukstai_11589346-crop-467x337.webp",
-   "zona": "C",
-   "zonos_aprasas": "Artimiausias rajonas",
-   "teritorija": "rajonas",
-   "seniunija": "Dauparų-Kvietinių",
-   "gyvenviete": "Šakiniai",
-   "namo_tipas": "atskiras namas",
-   "apdaila": "nezinoma",
-   "irengimo_samata": 0,
-   "bendra_kaina": 99000.0,
-   "telpa": true,
-   "balas": 57,
-   "data_nezinoma": true,
-   "pirma_karta": "2026-12-22",
-   "dinge": "2026-12-26",
-   "kopijos": 2,
-   "kopiju_nuorodos": [
-    "https://www.realu.lt/parduodamas-namas-sakiniu-k-klaipedos-r-sav-160-m2-ploto-2-aukstai-realu113254"
-   ]
   }
  ],
  "neveike": [
-  "alio.lt"
+  "alio.lt",
+  "capital.lt"
  ]
 };
