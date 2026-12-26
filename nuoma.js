@@ -1,6 +1,6 @@
 // Sugeneruota automatiskai. Ranka neredaguoti.
 window.NUOMA = {
- "atnaujinta": "2026-12-26 22:56",
+ "atnaujinta": "2026-12-26 23:22",
  "kriterijai": {
   "kaina_iki": 1000,
   "kambariu_nuo": 2,
@@ -43,13 +43,13 @@ window.NUOMA = {
   "domoplius_lt": {
    "statusas": "is atminties",
    "rasta": 93,
-   "amzius_val": 1.1,
+   "amzius_val": 1.6,
    "buvo": 93
   },
   "kampas_lt": {
    "statusas": "is atminties",
    "rasta": 35,
-   "amzius_val": 1.1,
+   "amzius_val": 1.6,
    "buvo": 35
   },
   "realu_lt": {

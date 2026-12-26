@@ -1,6 +1,6 @@
 // Sugeneruota automatiskai. Ranka neredaguoti.
 window.DUOMENYS = {
- "atnaujinta": "2026-12-26 22:56",
+ "atnaujinta": "2026-12-26 23:22",
  "kriterijai": {
   "biudzetas": 200000,
   "min_plotas": 90,
@@ -47,7 +47,7 @@ window.DUOMENYS = {
   "rinka_lt": {
    "statusas": "is atminties",
    "rasta": 42,
-   "amzius_val": 1.2,
+   "amzius_val": 1.6,
    "buvo": 42
   },
   "capital_lt": {
@@ -57,7 +57,7 @@ window.DUOMENYS = {
   "rutosnt_lt": {
    "statusas": "is atminties",
    "rasta": 120,
-   "amzius_val": 1.1,
+   "amzius_val": 1.6,
    "buvo": 120
   },
   "alio_lt": {
@@ -67,7 +67,7 @@ window.DUOMENYS = {
   "domoplius_lt": {
    "statusas": "is atminties",
    "rasta": 216,
-   "amzius_val": 1.2,
+   "amzius_val": 1.6,
    "buvo": 216
   },
   "nekilnojamasturtas_lt": {
@@ -77,25 +77,25 @@ window.DUOMENYS = {
   "kampas_lt": {
    "statusas": "is atminties",
    "rasta": 108,
-   "amzius_val": 1.2,
+   "amzius_val": 1.6,
    "buvo": 108
   },
   "inreal_lt": {
    "statusas": "is atminties",
    "rasta": 2,
-   "amzius_val": 1.2,
+   "amzius_val": 1.6,
    "buvo": 2
   },
   "ntportalas_lt": {
    "statusas": "is atminties",
    "rasta": 31,
-   "amzius_val": 1.2,
+   "amzius_val": 1.6,
    "buvo": 31
   },
   "ltestate_lt": {
    "statusas": "is atminties",
    "rasta": 2,
-   "amzius_val": 1.2,
+   "amzius_val": 1.6,
    "buvo": 2
   },
   "ober_haus_lt": {
