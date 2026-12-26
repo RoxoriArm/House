@@ -38,6 +38,35 @@ header{background:var(--gelme);color:#dfe8e7;padding:22px 18px 18px}
 h1{margin:0;font-size:1.45rem;font-weight:600;letter-spacing:.2px}
 .meta{margin-top:6px;font-size:.85rem;color:#9fb5b4}
 
+/* ------------------------------------------------ skilciu perjungiklis
+   Dvi skiltys: parduodami namai ir nuoma. Kuri rodoma, pasako adresas
+   (?skiltis=nuoma). Klase rezNuoma ant <body> uzdedama dar pries piesiant
+   puslapi, todel ne tos skilties valdikliai nesumirga. Elementas su
+   data-skiltis matomas tik savo skiltyje; be jo - abiejose. */
+body:not(.rezNuoma) [data-skiltis="nuoma"],
+body.rezNuoma [data-skiltis="pirkti"]{display:none!important}
+body.beDuomenu .filtrai,body.beDuomenu details.blokas{display:none!important}
+.galva{display:flex;align-items:center;gap:10px 28px}
+.galva .pavad{flex:1 1 auto;min-width:0}
+.skiltys{
+  flex:none;display:flex;border:1px solid #3a5d64;border-radius:8px;overflow:hidden;
+}
+.skiltys a{
+  display:block;min-width:150px;padding:6px 16px 5px;line-height:1.25;
+  color:#dfe8e7;text-decoration:none;font-size:.95rem;font-weight:600;
+}
+.skiltys a+a{border-left:1px solid #3a5d64}
+.skiltys a i{
+  display:block;font-style:normal;font-weight:400;font-size:.7rem;
+  color:#9fb5b4;white-space:nowrap;
+}
+.skiltys a:hover{background:#1b424a}
+.skiltys a:focus-visible{outline:2px solid #dfe8e7;outline-offset:-3px}
+body:not(.rezNuoma) #skPirkti,body.rezNuoma #skNuoma{
+  background:var(--popierius);color:var(--gelme);
+}
+body:not(.rezNuoma) #skPirkti i,body.rezNuoma #skNuoma i{color:var(--pilka)}
+
 /* ------------------------------------------------------------- filtrai */
 .filtrai{
   position:sticky;top:0;z-index:30;background:var(--balta);
@@ -113,6 +142,13 @@ select:focus-visible,input:focus-visible,button:focus-visible{
 }
 .varnele input{margin:0;accent-color:var(--gelme)}
 .varnele .kiek{color:var(--pilka);font-size:.74rem;font-variant-numeric:tabular-nums}
+
+/* nuomos filtru smulkmenos: uzuomina salia "Kambariu nuo" ir varneles
+   pagrindineje eiluteje (objekto tipas) */
+.suUzuomina{display:flex;align-items:center;gap:8px}
+.suUzuomina select{min-width:72px}
+.suUzuomina .tekstMygt{white-space:nowrap}
+.eilVarn{min-height:32px;align-items:center}
 
 /* ----------------------------------------------- vietoviu skydelis */
 .vietSkydas{
@@ -281,6 +317,20 @@ main{max-width:1180px;margin:0 auto;padding:18px 18px 60px}
 .z-SENAS{background:rgba(61,79,84,.92);letter-spacing:.02em}
 .senakaina{text-decoration:line-through;color:var(--pilka);font-size:.85rem;margin-right:6px;font-weight:400}
 
+/* nuomos kortele: "/mėn." prie kainos, rezervuoti skelbimai */
+.permen{
+  font:400 .8rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--pilka);margin-left:2px;
+}
+.z-REZERV{background:rgba(61,79,84,.92)}
+.irasas.rezerv .foto img{opacity:.6}
+.pasleptaPastaba{margin:22px 0 0;text-align:center;font-size:.86rem;color:var(--pilka)}
+.pasleptaPastaba .tekstMygt{font-size:.86rem}
+/* ta pati pastaba virs saraso - tik telefone, kur filtrai suskleisti */
+#sarasoPradzia{display:none}
+#sarasoPradzia .pasleptaPastaba{margin:0 2px 10px;text-align:left;font-size:.82rem}
+#sarasoPradzia .tekstMygt{font-size:.82rem}
+
 /* sirdele - balta apskritima nuotraukos kampe */
 .sirdele{
   position:absolute;top:9px;right:9px;z-index:2;
@@ -364,6 +414,9 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
   h1{font-size:1.02rem;line-height:1.25;letter-spacing:0}
   .meta{margin-top:2px;font-size:.72rem;line-height:1.35}
   .metaIlgas{display:none}          /* biudžetas ir datų ribos - tik ekrane */
+  .galva{gap:7px 16px}
+  .skiltys a{min-width:0;padding:4px 14px 3px;font-size:.86rem}
+  .skiltys a i{font-size:.64rem}
 
   .filtrai{padding:7px 12px;max-height:calc(100vh - 6px);overflow-y:auto}
   .mobJuosta{display:flex;align-items:center;gap:8px;min-height:36px}
@@ -382,7 +435,16 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
   }
   .suma{display:none}               /* skaičius rodomas mobJuostoje */
   .megstamiLaukas{display:none}     /* telefone yra ♥ mygtukas juostoje */
-  #paaiskinimas{max-width:none}
+  #paaiskinimas,#nPaaiskinimas{max-width:none}
+  .suUzuomina select{width:auto;flex:none}
+  #sarasoPradzia{display:block}
+}
+/* Staciame telefone perjungiklis - atskira eilute per visa ploti, virs
+   antrastes. Pasuktame (platus, bet zemas) lieka desineje. */
+@media (max-width:760px){
+  .galva{flex-wrap:wrap}
+  .skiltys{order:-1;flex:1 1 100%}
+  .skiltys a{flex:1 1 0;text-align:center}
 }
 
 @media (max-width:900px){
@@ -421,11 +483,26 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
 </style>
 </head>
 <body>
+<script>
+// Skiltis is adreso: ?skiltis=nuoma - nuoma, visa kita - parduodami namai.
+// Klase uzdedama cia, dar pries piesiant puslapi, kad nesumirgetu ne tos
+// skilties antraste ir filtrai.
+if (/[?&]skiltis=nuoma(&|$)/.test(location.search)) document.body.className = "rezNuoma";
+</script>
 
 <header>
-  <div class="vidus">
-    <h1>Namai Klaipėdoje ir Klaipėdos rajone</h1>
-    <p class="meta" id="antraste">Kraunama…</p>
+  <div class="vidus galva">
+    <div class="pavad">
+      <h1><span data-skiltis="pirkti">Namai Klaipėdoje ir Klaipėdos rajone</span><span
+          data-skiltis="nuoma">Nuoma Klaipėdoje ir Klaipėdos rajone</span></h1>
+      <p class="meta" id="antraste">Kraunama…</p>
+    </div>
+    <!-- Perjungiklis - paprastos nuorodos: puslapis uzsikrauna is naujo su
+         kita skiltimi. Po pavadinimu - tos skilties atnaujinimo data. -->
+    <nav class="skiltys" aria-label="Skiltis">
+      <a id="skPirkti" href="index.html">Pirkti<i id="skPirktiData">&nbsp;</i></a>
+      <a id="skNuoma" href="index.html?skiltis=nuoma">Nuomotis<i id="skNuomaData">&nbsp;</i></a>
+    </nav>
   </div>
 </header>
 
@@ -462,8 +539,8 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
           <div class="sparcios" id="sparcios">
             <button type="button" data-set="visos" aria-pressed="false">Visos</button>
             <button type="button" data-set="miestas" aria-pressed="false">Tik miestas</button>
-            <button type="button" data-set="arti" aria-pressed="false">Miestas + Sendvaris</button>
-            <button type="button" data-set="bed" aria-pressed="false">Be tolimo rajono</button>
+            <button type="button" data-set="arti" aria-pressed="false" data-skiltis="pirkti">Miestas + Sendvaris</button>
+            <button type="button" data-set="bed" aria-pressed="false" data-skiltis="pirkti">Be tolimo rajono</button>
             <button type="button" data-set="nieko" aria-pressed="false">Nieko</button>
           </div>
           <div class="medis" id="vietMedis"></div>
@@ -476,7 +553,7 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
         </div>
       </div>
 
-      <div class="laukas"><label for="fKaina">Skelbimo kaina iki</label>
+      <div class="laukas" data-skiltis="pirkti"><label for="fKaina">Skelbimo kaina iki</label>
         <select id="fKaina">
           <option value="">bet kokia</option>
           <option value="120000">120 000 €</option>
@@ -486,7 +563,7 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
           <option value="250000">250 000 €</option>
         </select></div>
 
-      <div class="laukas"><label for="fBendra">Su įrengimu iki</label>
+      <div class="laukas" data-skiltis="pirkti"><label for="fBendra">Su įrengimu iki</label>
         <select id="fBendra">
           <option value="">bet kokia</option>
           <option value="150000">150 000 €</option>
@@ -496,7 +573,7 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
           <option value="260000">260 000 €</option>
         </select></div>
 
-      <div class="laukas"><label for="fPlotas">Plotas nuo</label>
+      <div class="laukas" data-skiltis="pirkti"><label for="fPlotas">Plotas nuo</label>
         <select id="fPlotas">
           <option value="90">90 m²</option>
           <option value="110">110 m²</option>
@@ -505,11 +582,58 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
           <option value="200">200 m²</option>
         </select></div>
 
-      <div class="laukas"><label for="fRikiuoti">Rikiuoti</label>
+      <div class="laukas" data-skiltis="pirkti"><label for="fRikiuoti">Rikiuoti</label>
         <select id="fRikiuoti">
           <option value="balas">tinkamiausi viršuje</option>
           <option value="kaina">pigiausi viršuje</option>
           <option value="bendra">pigiausi su įrengimu</option>
+          <option value="kaina-desc">brangiausi viršuje</option>
+          <option value="plotas-desc">didžiausi viršuje</option>
+          <option value="uzm2">pigiausi už m²</option>
+          <option value="nauji">naujausi skelbimai</option>
+        </select></div>
+
+      <!-- Nuomos skilties filtrai. "Kaina iki" ir "Kambarių nuo" reikšmes
+           pagal nuoma.js kriterijus surašo kodas (nuomosValdikliai). -->
+      <div class="laukas" data-skiltis="nuoma"><label for="nKaina">Kaina iki</label>
+        <select id="nKaina">
+          <option value="600">600 €/mėn.</option>
+          <option value="700">700 €/mėn.</option>
+          <option value="800">800 €/mėn.</option>
+          <option value="900">900 €/mėn.</option>
+          <option value="">1000 €/mėn.</option>
+        </select></div>
+
+      <div class="laukas" data-skiltis="nuoma"><label for="nKamb">Kambarių nuo</label>
+        <div class="suUzuomina">
+          <select id="nKamb">
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+          <button type="button" class="tekstMygt" id="kambUzuomina" hidden
+                  title="Tiek skelbimų slepia šis filtras. Spausk — parodys ir juos."></button>
+        </div></div>
+
+      <div class="laukas" data-skiltis="nuoma"><label for="nPlotas">Plotas nuo</label>
+        <select id="nPlotas">
+          <option value="">bet koks</option>
+          <option value="40">40 m²</option>
+          <option value="50">50 m²</option>
+          <option value="60">60 m²</option>
+          <option value="70">70 m²</option>
+          <option value="80">80 m²</option>
+        </select></div>
+
+      <div class="laukas" data-skiltis="nuoma">
+        <span class="uzrasas">Objekto tipas</span>
+        <div class="varneliu-eile eilVarn" id="gnObjektai"></div>
+      </div>
+
+      <div class="laukas" data-skiltis="nuoma"><label for="nRikiuoti">Rikiuoti</label>
+        <select id="nRikiuoti">
+          <option value="balas">tinkamiausi viršuje</option>
+          <option value="kaina">pigiausi viršuje</option>
           <option value="kaina-desc">brangiausi viršuje</option>
           <option value="plotas-desc">didžiausi viršuje</option>
           <option value="uzm2">pigiausi už m²</option>
@@ -540,19 +664,19 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
     </div>
 
     <div class="daugiau" id="daugiau" hidden>
-      <div class="grupe">
+      <div class="grupe" data-skiltis="pirkti">
         <span class="uzrasas">Namo tipas</span>
         <div class="varneliu-eile" id="gTipai"></div>
       </div>
-      <div class="grupe">
+      <div class="grupe" data-skiltis="pirkti">
         <span class="uzrasas">Apdaila</span>
         <div class="varneliu-eile" id="gApdaila"></div>
       </div>
-      <div class="grupe">
+      <div class="grupe" data-skiltis="pirkti">
         <span class="uzrasas">Šaltinis</span>
         <div class="varneliu-eile" id="gSaltiniai"></div>
       </div>
-      <div class="grupe">
+      <div class="grupe" data-skiltis="pirkti">
         <label for="fMetai">Statyta nuo</label>
         <select id="fMetai">
           <option value="">bet kada</option>
@@ -563,7 +687,7 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
           <option value="2018">2018</option>
         </select>
       </div>
-      <div class="grupe">
+      <div class="grupe" data-skiltis="pirkti">
         <label for="fData">Skelbimas ne senesnis</label>
         <select id="fData">
           <option value="">bet kada</option>
@@ -574,7 +698,7 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
           <option value="730">dvejų metų</option>
         </select>
       </div>
-      <div class="grupe">
+      <div class="grupe" data-skiltis="pirkti">
         <label for="fKamb">Kambarių nuo</label>
         <select id="fKamb">
           <option value="">bet kiek</option>
@@ -583,7 +707,7 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
           <option value="5">5</option>
         </select>
       </div>
-      <div class="grupe">
+      <div class="grupe" data-skiltis="pirkti">
         <label for="fSklypas">Sklypas nuo</label>
         <select id="fSklypas">
           <option value="">bet koks</option>
@@ -594,12 +718,64 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
         </select>
       </div>
       <div class="grupe" style="align-self:flex-end;max-width:250px"
-           id="paaiskinimas">
+           id="paaiskinimas" data-skiltis="pirkti">
         <span class="uzrasas">&nbsp;</span>
         <span style="font-size:.76rem;color:var(--pilka)">
           Nenurodyti metai, kambariai, sklypas ar data skelbimo neatmeta —
           tokie lieka sąraše ir pažymimi. capital.lt ir rutosnt.lt datos
           neduoda visai.
+        </span>
+      </div>
+
+      <!-- Nuomos skilties papildomi filtrai -->
+      <div class="grupe" data-skiltis="nuoma">
+        <span class="uzrasas">Šaltinis</span>
+        <div class="varneliu-eile" id="gnSaltiniai"></div>
+      </div>
+      <div class="grupe" data-skiltis="nuoma">
+        <label for="nData">Skelbimas matomas ne ilgiau nei</label>
+        <select id="nData">
+          <option value="">bet kiek</option>
+          <option value="7">savaitę</option>
+          <option value="14">dvi savaites</option>
+          <option value="30">mėnesį</option>
+          <option value="90">3 mėnesius</option>
+          <option value="180">pusę metų</option>
+        </select>
+      </div>
+      <div class="grupe" data-skiltis="nuoma">
+        <label for="nAukstas">Aukštas</label>
+        <select id="nAukstas">
+          <option value="">bet koks</option>
+          <option value="1">tik pirmas</option>
+          <option value="ne1">ne pirmas</option>
+          <option value="iki3">ne aukščiau 3</option>
+          <option value="iki5">ne aukščiau 5</option>
+        </select>
+      </div>
+      <!-- Baldų sąrašai beveik niekada nenurodo; grupė atsiranda tik tada,
+           kai bent vienas skelbimas apie juos ką nors sako. -->
+      <div class="grupe" data-skiltis="nuoma" id="gnBalduGrupe" hidden>
+        <span class="uzrasas">Baldai</span>
+        <div class="varneliu-eile" id="gnBaldai"></div>
+      </div>
+      <div class="grupe" data-skiltis="nuoma">
+        <label for="nMetai">Statyta nuo</label>
+        <select id="nMetai">
+          <option value="">bet kada</option>
+          <option value="1970">1970</option>
+          <option value="1990">1990</option>
+          <option value="2000">2000</option>
+          <option value="2010">2010</option>
+          <option value="2018">2018</option>
+        </select>
+      </div>
+      <div class="grupe" style="align-self:flex-end;flex:1 1 300px"
+           id="nPaaiskinimas" data-skiltis="nuoma">
+        <span style="display:block;font-size:.76rem;line-height:1.45;color:var(--pilka)">
+          Nenurodytas aukštas, plotas ar statybos metai skelbimo neatmeta.
+          Portalai sąrašuose skelbimo datos nerodo, todėl skaičiuojama nuo
+          dienos, kai skelbimas pastebėtas pirmą kartą („matomas nuo“).
         </span>
       </div>
     </div>
@@ -612,11 +788,15 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
 </div>
 
 <main>
+  <!-- Nuoma, telefone: filtrai suskleisti, todėl užuomina apie filtro
+       „Kambarių nuo“ slepiamus skelbimus rodoma ir virš sąrašo. -->
+  <div id="sarasoPradzia" data-skiltis="nuoma"></div>
   <div id="sarasas"></div>
   <div id="sarasoGalas"></div>
 
   <details class="blokas" id="megstamiDinge" hidden>
-    <summary>Įsiminti namai, kurių sąraše nebėra
+    <summary><span data-skiltis="pirkti">Įsiminti namai</span><span
+        data-skiltis="nuoma">Įsiminti skelbimai</span>, kurių sąraše nebėra
       (<span id="kiekMegstamuDinge">0</span>)</summary>
     <p style="font-size:.82rem;color:var(--pilka);margin:6px 0">
       Širdelė lieka net tada, kai skelbimas nebeskelbiamas arba iškrenta
@@ -631,7 +811,8 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
   </details>
 
   <details class="blokas" id="dingeBlokas" hidden>
-    <summary>Dingę nuo praėjusio karto (<span id="kiekDinge">0</span>)</summary>
+    <summary>Dingę nuo praėjusio karto (<span id="kiekDinge">0</span>)<span
+        data-skiltis="nuoma"> — greičiausiai išnuomoti</span></summary>
     <ul id="sarasasDinge"></ul>
   </details>
 
@@ -642,14 +823,46 @@ details.blokas ul{font-size:.85rem;color:var(--pilka);line-height:1.7}
 </main>
 
 <script src="duomenys.js"></script>
+<!-- Nuomos skilties duomenys. Jei failo dar nera, narsykle tiesiog nieko
+     neikelia: pardavimo skiltis veikia kaip visada, o nuomos pasako, kad
+     duomenu dar nera. -->
+<script src="nuoma.js"></script>
 <script>
 (function(){
 "use strict";
 
-var D  = window.DUOMENYS || {};
+// DVI SKILTYS, VIENAS KODAS.
+//
+// Skiltis pasirenkama adresu (?skiltis=nuoma) ir, kol puslapis atidarytas,
+// nesikeicia: perjungiklis virsuje yra paprasta nuoroda, puslapis
+// uzsikrauna is naujo. Todel zemiau D, SK ir S visada reiskia VIENOS
+// skilties duomenis ir filtrus. Parduodamu namu kodas liko toks, koks
+// buvo; nuoma prideda savo dalis salia ir pakeicia jomis pardavimo dalis
+// tik tada, kai REZ_NUOMA.
+//
+// Zymos "tik-pirkti" ir "tik-nuoma" (kampiniuose skliaustuose, komentaro
+// eiluteje, su pabaigos zyma) skirtos tikrinti.py: pagal jas jis atskiria,
+// kuriuos skelbimo laukus (r.<laukas>) skaito kuri skiltis, ir palygina su
+// branduolys/isvestis.py sarasais LAUKAI ir NUOMOS_LAUKAI. Kodas be zymu
+// bendras abiem skiltims, todel jame galima naudoti tik tuos laukus, kurie
+// yra abiejuose sarasuose.
+var REZ_NUOMA = document.body.className.indexOf("rezNuoma") >= 0;
+var PIRKTI_D = window.DUOMENYS || {};
+var NUOMOS_D = (window.NUOMA && typeof window.NUOMA === "object") ? window.NUOMA : {};
+// nuoma.js gali dar nebuti arba buti tuscias.
+var NUOMA_YRA = Array.isArray(NUOMOS_D.skelbimai) &&
+                (NUOMOS_D.skelbimai.length > 0 || !!NUOMOS_D.atnaujinta);
+if (REZ_NUOMA && !NUOMA_YRA) document.body.classList.add("beDuomenu");
+
+var D  = REZ_NUOMA ? (NUOMA_YRA ? NUOMOS_D : {}) : PIRKTI_D;
 var SK = D.skelbimai || [];
 var BIUDZETAS = (D.kriterijai && D.kriterijai.biudzetas) || 200000;
 var SEN_ZONOS = D.seniunijos || {};
+// Nuomos kriterijai is nuoma.js (config.yaml blokas "nuoma"); pardavimo
+// skiltyje nenaudojami.
+var KRIT = D.kriterijai || {};
+var KAMB_ZEMIAUSIAI = +KRIT.kambariu_nuo || 2;              // maziau variklis nerenka
+var KAMB_NUO = String(+KRIT.rodyti_nuo_kambariu || 3);      // pradine filtro reiksme
 
 // Skelbimas pagal id - reikia sirdelems, kad paspaudus nereiketu
 // perbegti viso saraso.
@@ -699,18 +912,19 @@ function tokiePat(n){
   if (d === 0 || (dd >= 11 && dd <= 19)) return "dar " + n + " tokių pačių";
   return "dar " + n + " tokie patys";
 }
+// Nuomos skiltyje skaiciuojami ne namai, o skelbimai (butai, namai, dalys).
 function namu(n){
   var d = n % 10, dd = n % 100;
-  if (d === 1 && dd !== 11) return "namas";
-  if (d === 0 || (dd >= 11 && dd <= 19)) return "namų";
-  return "namai";
+  if (d === 1 && dd !== 11) return REZ_NUOMA ? "skelbimas" : "namas";
+  if (d === 0 || (dd >= 11 && dd <= 19)) return REZ_NUOMA ? "skelbimų" : "namų";
+  return REZ_NUOMA ? "skelbimai" : "namai";
 }
 // Galininkas: "Rodyti 1 namą / 5 namus / 12 namų".
 function namus(n){
   var d = n % 10, dd = n % 100;
-  if (d === 1 && dd !== 11) return "namą";
-  if (d === 0 || (dd >= 11 && dd <= 19)) return "namų";
-  return "namus";
+  if (d === 1 && dd !== 11) return REZ_NUOMA ? "skelbimą" : "namą";
+  if (d === 0 || (dd >= 11 && dd <= 19)) return REZ_NUOMA ? "skelbimų" : "namų";
+  return REZ_NUOMA ? "skelbimus" : "namus";
 }
 
 // Senesniuose duomenyse teritorijos lauko dar nebuvo - tada spejam is teksto.
@@ -732,11 +946,17 @@ function terit(r){ return r.teritorija || (rajone(r) ? "rajonas" : "miestas"); }
 // Saugom ne vien varnelę, o ir skelbimo nuotrupą (vieta, kaina, nuoroda).
 // Taip įsimintas namas matomas net tada, kai jis iš skelbimų dingsta -
 // kitaip tyliai išgaruotų būtent tas, kuris labiausiai rūpėjo.
-var SIRDELES = imk("namai_sirdeles", null);
+//
+// Nuomos skiltis turi SAVO širdeles ir savo filtrų atmintį (kiti raktai).
+// Pardavimo raktų ji neskaito ir nerašo - šeimos pažymėti namai lieka.
+var SIRDZIU_RAKTAS = REZ_NUOMA ? "nuoma_sirdeles" : "namai_sirdeles";
+var FILTRU_RAKTAS  = REZ_NUOMA ? "nuoma_filtrai_v1" : "namai_filtrai_v3";
+
+var SIRDELES = imk(SIRDZIU_RAKTAS, null);
 if (!SIRDELES || typeof SIRDELES !== "object") {
   SIRDELES = {};
   // Senoji žvaigždučių atmintis - perkeliam, kad niekas nedingtų.
-  var senos = imk("namai_zvaigzdes", null);
+  var senos = REZ_NUOMA ? null : imk("namai_zvaigzdes", null);
   if (senos && typeof senos === "object") {
     Object.keys(senos).forEach(function(id){ SIRDELES[id] = {}; });
   }
@@ -744,7 +964,7 @@ if (!SIRDELES || typeof SIRDELES !== "object") {
 
 function sirdeliuKiek(){ return Object.keys(SIRDELES).length; }
 
-function irasykSirdeles(){ dek("namai_sirdeles", SIRDELES); }
+function irasykSirdeles(){ dek(SIRDZIU_RAKTAS, SIRDELES); }
 
 function perjunkSirdele(r){
   if (SIRDELES[r.id]) {
@@ -764,6 +984,13 @@ function perjunkSirdele(r){
 }
 
 function numatyta(){
+  // Nuoma: filtras "Kambarių nuo" iš pradžių stovi ties 3 (du miegamieji),
+  // nors renkami ir 2 kambarių butai - jie matomi jį pakeitus.
+  if (REZ_NUOMA) return {
+    kaina:"", kamb:KAMB_NUO, plotas:"", metai:"", data:"", aukstas:"",
+    objektai:[], saltiniai:[], baldai:[], rodyti:"", rikiuoti:"balas",
+    off:[], daugiau:false, slepti:false
+  };
   return {
     kaina:"", bendra:"", plotas:"90", metai:"", kamb:"", sklypas:"", data:"",
     tipai:[], apdailos:[], saltiniai:[], rodyti:"", rikiuoti:"balas",
@@ -794,9 +1021,13 @@ var S = numatyta();
 var EILUCIU = ["kaina","bendra","plotas","metai","kamb","sklypas","data",
                "rodyti","rikiuoti"];
 var SARASU  = ["tipai","apdailos","saltiniai"];   // "off" tvarkomas atskirai
+if (REZ_NUOMA) {
+  EILUCIU = ["kaina","kamb","plotas","metai","data","aukstas","rodyti","rikiuoti"];
+  SARASU  = ["objektai","saltiniai","baldai"];
+}
 
 function busenaIsAtminties(){
-  var i = imk("namai_filtrai_v3", null);
+  var i = imk(FILTRU_RAKTAS, null);
   if (i && typeof i === "object") {
     EILUCIU.forEach(function(k){ if (typeof i[k] === "string") S[k] = i[k]; });
     SARASU.forEach(function(k){ if (Array.isArray(i[k])) S[k] = i[k].slice(); });
@@ -834,7 +1065,7 @@ function busenaIsAdreso(){
 }
 var adresoLaikmatis = null;
 function irasykBusena(){
-  dek("namai_filtrai_v3", S);
+  dek(FILTRU_RAKTAS, S);
   if (adresoLaikmatis) clearTimeout(adresoLaikmatis);
   adresoLaikmatis = setTimeout(function(){
     try {
@@ -1181,6 +1412,7 @@ function taikykPaieska(){
 //
 // Nezinoma reiksme NIEKADA neatmeta - taip pat kaip variklyje. Skelbime
 // gali nebuti statybos metu, kambariu ar sklypo, o namas del to ne blogesnis.
+// <tik-pirkti>
 var TESTAI = {
   kaina:     function(r){ return !S.kaina   || sk(r.kaina) <= +S.kaina; },
   bendra:    function(r){ return !S.bendra  || sk(r.bendra_kaina || r.kaina) <= +S.bendra; },
@@ -1202,6 +1434,51 @@ var TESTAI = {
   },
   vieta:     function(r){ return praeinaVietove(r); }
 };
+// </tik-pirkti>
+
+// <tik-nuoma>
+// Nuomos filtrai. Taisykle ta pati: nezinoma reiksme skelbimo neatmeta.
+//
+// Kambariai. Seimai reikia dvieju miegamuju, o skelbimuose rasomi kambariai:
+// du miegamieji praktiskai reiskia 3 kambarius (NUOMA_PROJEKTAS.md, S1).
+// Todel skelbimas, kuriame aiskiai parasyta N miegamuju, laikomas N+1
+// kambario - kaip ir variklio baluose.
+function kambariuEkv(r){
+  return Math.max(sk(r.kambariai), r.miegamieji ? sk(r.miegamieji) + 1 : 0);
+}
+// Skelbimo datos portalai sarasuose nerodo. Todel "kada idetas" nuomai
+// reiskia "kada pirma karta pastebetas" (pirma_karta); jei saltinis data
+// duoda, imama ji.
+function nuomosData(r){ return r.data || r.pirma_karta || ""; }
+
+var NUOMOS_TESTAI = {
+  kaina:     function(r){ return !S.kaina  || sk(r.kaina) <= +S.kaina; },
+  kamb:      function(r){ var k = kambariuEkv(r); return !S.kamb || !k || k >= +S.kamb; },
+  plotas:    function(r){ return !S.plotas || !r.plotas || sk(r.plotas) >= +S.plotas; },
+  metai:     function(r){ return !S.metai  || !r.metai || r.metai >= +S.metai; },
+  data:      function(r){ var d = nuomosData(r); return !S.data || !d || d >= dataRiba(+S.data); },
+  aukstas:   function(r){
+    var a = sk(r.aukstas);
+    if (!S.aukstas || !a) return true;
+    if (S.aukstas === "1")    return a === 1;
+    if (S.aukstas === "ne1")  return a > 1;
+    if (S.aukstas === "iki3") return a <= 3;
+    if (S.aukstas === "iki5") return a <= 5;
+    return true;
+  },
+  objektai:  function(r){ return !S.objektai.length || S.objektai.indexOf(r.objektas || "") >= 0; },
+  baldai:    function(r){ return !S.baldai.length || S.baldai.indexOf(r.baldai || "") >= 0; },
+  saltiniai: function(r){ return !S.saltiniai.length || S.saltiniai.indexOf(r.saltinis || "") >= 0; },
+  rodyti:    function(r){
+    if (S.rodyti === "sirdis") return !!SIRDELES[r.id];
+    if (S.rodyti === "nauji")  return r.zyma === "NAUJAS";
+    if (S.rodyti === "atpigo") return r.zyma === "ATPIGO";
+    return true;
+  },
+  vieta:     function(r){ return praeinaVietove(r); }
+};
+if (REZ_NUOMA) TESTAI = NUOMOS_TESTAI;
+// </tik-nuoma>
 var TESTU_VARDAI = Object.keys(TESTAI);
 
 function praeina(r, praleisk){
@@ -1227,6 +1504,28 @@ var RIKIAVIMAI = {
   nauji:        function(a, b){ return String(b.data || "").localeCompare(String(a.data || "")); }
 };
 
+// <tik-nuoma>
+// Rezervuoti skelbimai - visada saraso gale, kad ir kaip rikiuotum (S12).
+// Kai lygu, lieka nuoma.js tvarka (variklis jau surikiavo pagal balus).
+function rezGale(f){
+  return function(a, b){
+    return (a.rezervuota ? 1 : 0) - (b.rezervuota ? 1 : 0) || f(a, b);
+  };
+}
+if (REZ_NUOMA) RIKIAVIMAI = {
+  balas:        rezGale(function(a, b){ return sk(b.balas) - sk(a.balas) ||
+                                               sk(a.kaina) - sk(b.kaina); }),
+  kaina:        rezGale(function(a, b){ return (sk(a.kaina) || 1e9) - (sk(b.kaina) || 1e9); }),
+  "kaina-desc": rezGale(function(a, b){ return sk(b.kaina) - sk(a.kaina); }),
+  "plotas-desc":rezGale(function(a, b){ return sk(b.plotas) - sk(a.plotas); }),
+  uzm2:         rezGale(function(a, b){
+                  var x = sk(a.kaina) && sk(a.plotas) ? a.kaina / a.plotas : 1e9;
+                  var y = sk(b.kaina) && sk(b.plotas) ? b.kaina / b.plotas : 1e9;
+                  return x - y; }),
+  nauji:        rezGale(function(a, b){ return nuomosData(b).localeCompare(nuomosData(a)); })
+};
+// </tik-nuoma>
+
 // ============================================================ sąrašas
 
 var PORCIJA = 60;
@@ -1237,6 +1536,7 @@ var paskutinis = [];
 // nuo 2026-09-21 nebespėja: jei skelbime nėra statybos baigtumo, sąmata
 // lygi nuliui ir puslapis apie tai pasako atvirai. Melagingas skaičius
 // čia būtų blogiau nei tuščia vieta - pagal jį renkamasi namas.
+// <tik-pirkti>
 function samatosEilute(r){
   var samata = sk(r.irengimo_samata);
   if (samata > 0) {
@@ -1250,6 +1550,7 @@ function samatosEilute(r){
   }
   return '<div class="samata nezinia">įrengimo sąmata neskaičiuota</div>';
 }
+// </tik-pirkti>
 
 // Ikonos korteles savybems. Paprastos linijines, piestos cia pat -
 // jokiu isoriniu bibliotekų, kad puslapis liktu du statiniai failai.
@@ -1261,7 +1562,11 @@ var IKONOS = {
   sildymas: '<path d="M8.5 1.8c.4 2.4 3.7 3.8 3.7 7.3a3.7 3.7 0 0 1-7.4 0c0-1.6.8-2.5 1.6-3.3.2 1.2.8 1.9 1.6 2.1-.4-2.1-.1-4.3.5-6.1z"/>',
   apdaila:  '<rect x="2" y="2.5" width="10" height="4" rx="1"/><path d="M12 4.5h2v3.5H8V10M7 10h2v4.5H7z"/>',
   tipas:    '<path d="M2 8.2L8.5 2.5 15 8.2M4 6.8v7.7h9V6.8"/><path d="M7 14.5v-4h3v4"/>',
-  baigtumas:'<circle cx="8.5" cy="8.5" r="6"/><path d="M8.5 2.5v6h6"/>'
+  baigtumas:'<circle cx="8.5" cy="8.5" r="6"/><path d="M8.5 2.5v6h6"/>',
+  // nuomos kortelei
+  aukstas:  '<path d="M2 14.5h3.5V11H9V7.5h3.5V4H15"/>',
+  miegamieji:'<path d="M2 13.5V4.5M2 11h13v2.5M15 11V9a2 2 0 0 0-2-2H7.5v4"/><circle cx="4.7" cy="8.4" r="1.2"/>',
+  baldai:   '<path d="M4 8.5V6a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v2.5"/><path d="M2 9.8a1.3 1.3 0 0 1 2.6 0v1.7h7.8V9.8a1.3 1.3 0 0 1 2.6 0v3.7H2zM4 13.5v1.3M13 13.5v1.3"/>'
 };
 function ikona(v){
   return '<svg viewBox="0 0 17 17" aria-hidden="true">' + IKONOS[v] + '</svg>';
@@ -1275,6 +1580,7 @@ function savybe(v, html, antraste, nezinoma){
 var ZONU_SPALVOS = {A:"#1c6b4a", B:"#2f7d5c", C:"#8a6a12", D:"#9b3b23"};
 var TIPU_TRUMPI = {"atskiras namas":"atskiras", "kotedžas / dalis":"kotedžas / dalis"};
 
+// <tik-pirkti>
 function kortele(r){
   var u = saugusUrl(r.url);
   var pav = esc(r.vieta || r.pavadinimas || "Be pavadinimo");
@@ -1379,6 +1685,166 @@ function kortele(r){
     '</div>' +
   '</article>';
 }
+// </tik-pirkti>
+
+// <tik-nuoma>
+// 48.87 -> "48,9"; 59 -> "59".
+function skaicius(n){
+  return (+n).toLocaleString("lt-LT", {maximumFractionDigits: 1});
+}
+
+// Nuomos kortele. Tik faktai: kaina per menesi, kambariai, plotas, aukstas,
+// vieta, objekto rusis, saltinis. Skelbimu aprasymai nerodomi (ju ir nera
+// nuoma.js). Sandara ir klases - kaip pardavimo korteles, kad abi skiltys
+// atrodytu vienodai ir telefone elgtusi taip pat.
+function nuomosKortele(r){
+  var u = saugusUrl(r.url);
+  // Miestas ar rajonas jau parasytas eiluteje virs pavadinimo, todel is
+  // pavadinimo numetamas: "Klaipėdos m., Centras, S. Šimkaus g." ->
+  // "Centras, S. Šimkaus g.". Jei po to nieko nelieka - rodoma visa vieta.
+  var visaVieta = String(r.vieta || r.pavadinimas || "Be pavadinimo");
+  var beMiesto = visaVieta.replace(/^Klaipėdos\s+(m\.\s*sav\.|r\.\s*sav\.|m\.|miestas|rajonas),?\s*/i, "");
+  var pav = esc(beMiesto || visaVieta);
+  var nuotr = saugusUrl(r.nuotrauka);
+  var uzm2 = (sk(r.kaina) && sk(r.plotas)) ? skaicius(r.kaina / r.plotas) + " €/m²" : "";
+
+  // ---- savybes: kambariai, plotas ir objekto rusis visada, kitos - jei zinomos
+  var sav = [];
+  if (r.kambariai) {
+    sav.push(savybe("kambariai", '<b>' + esc(r.kambariai) + '</b> kamb.', "Kambariai"));
+  } else if (!r.miegamieji) {
+    sav.push(savybe("kambariai", 'kambariai nežinomi', "Kambarių skaičius nenurodytas", true));
+  }
+  if (r.miegamieji) sav.push(savybe("miegamieji", '<b>' + esc(r.miegamieji) + '</b> mieg.', "Miegamieji"));
+  sav.push(savybe("plotas", '<b>' + (r.plotas ? esc(skaicius(r.plotas)) : "?") + '</b> m²', "Plotas"));
+  // Pastato aukstu skaiciaus sarasuose daznai nera - tada rodomas tik aukstas.
+  if (r.aukstas) {
+    sav.push(savybe("aukstas", '<b>' + esc(r.aukstas) + '</b> aukštas' +
+                               (r.aukstu ? ' iš ' + esc(r.aukstu) : ''), "Aukštas"));
+  } else if (r.aukstu) {
+    sav.push(savybe("aukstas", esc(r.aukstu) + ' a. pastatas', "Pastato aukštų skaičius"));
+  }
+  sav.push(savybe("tipas", esc(r.objektas || "rūšis nežinoma"), "Objekto tipas", !r.objektas));
+  if (r.metai) sav.push(savybe("metai", '<b>' + esc(r.metai) + '</b> m.', "Statybos metai"));
+  if (r.baldai) sav.push(savybe("baldai", esc(r.baldai), "Baldai"));
+  if (r.sildymas) sav.push(savybe("sildymas", esc(r.sildymas), "Šildymas: " + r.sildymas));
+
+  // ---- vietove virs antrastes: zonos raide + mikrorajonas ar gyvenviete
+  var zona = r.zona && ZONU_SPALVOS[r.zona]
+    ? '<span class="zonaZ" style="color:' + ZONU_SPALVOS[r.zona] + '" title="Zona ' +
+        esc(r.zona) + ': ' + esc(r.zonos_aprasas || "") + '">' + esc(r.zona) + '</span>' : '';
+  var vietosEil = [r.gyvenviete, r.seniunija ? r.seniunija + " sen." : null, r.zonos_aprasas]
+                  .filter(function(x, i, a){ return x && a.indexOf(x) === i; })
+                  .map(esc).join(" · ");
+  if (r.vietove_nepatikslinta) vietosEil += ' · <span class="nezinia">vietovė nepatikslinta</span>';
+
+  // ---- saltinis apacioje; tas pats bustas kitame portale - laukas "kitur"
+  var saltEil = esc(r.saltinis || "");
+  if (r.kopijos > 1) saltEil += '<span class="kopijos">' + esc(tokiePat(r.kopijos - 1)) + '</span>';
+  if (r.kitur && r.kitur.length) {
+    saltEil += ' · taip pat: ' + r.kitur.map(function(k){
+      var ku = saugusUrl(k.url);
+      var v = esc(k.saltinis || "kitas portalas");
+      return ku ? '<a href="' + esc(ku) + '" target="_blank" rel="noopener noreferrer">' + v + '</a>' : v;
+    }).join(", ");
+  }
+  // Skelbimo datos saltiniai neduoda - rodoma, nuo kada skelbimas matomas.
+  saltEil += r.data
+    ? ' · ' + esc(r.data)
+    : (r.pirma_karta ? ' · matomas nuo ' + esc(r.pirma_karta)
+                     : ' · <span class="nezinia">data nežinoma</span>');
+
+  // ---- zymos ant nuotraukos
+  var zymos = '';
+  if (r.zyma) zymos += '<span class="zyma z-' + esc(r.zyma) + '">' + esc(r.zyma) + '</span>';
+  if (r.rezervuota) zymos += '<span class="zyma z-REZERV" title="Skelbime pažymėta, ' +
+    'kad būstas rezervuotas.">REZERVUOTA</span>';
+  if (r.neatnaujinta) zymos += '<span class="zyma z-SENAS" title="Šis šaltinis paskutinio paleidimo metu neatsakė. ' +
+    'Rodoma, kas buvo matyta tą dieną; būstas gali būti jau išnuomotas.">NEATNAUJINTA NUO ' +
+    esc(r.neatnaujinta) + '</span>';
+
+  var img = nuotr
+    ? '<img loading="lazy" decoding="async" alt="" referrerpolicy="no-referrer" ' +
+      'onerror="this.classList.add(\'nera\')" src="' + esc(nuotr) + '">'
+    : '';
+  var foto = '<div class="foto' + (nuotr ? '' : ' beFoto') + '">' +
+      '<div class="beNuotr">' + '<svg viewBox="0 0 17 17" fill="none" stroke="currentColor" stroke-width="1" ' +
+        'aria-hidden="true">' + IKONOS.tipas + '</svg></div>' +
+      (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">' + img + '</a>' : img) +
+      (zymos ? '<div class="zymos">' + zymos + '</div>' : '') +
+      '<button class="sirdele" type="button" data-id="' + esc(r.id) + '" ' +
+        'aria-pressed="' + (SIRDELES[r.id] ? "true" : "false") + '" ' +
+        'title="Įsiminti šį skelbimą" aria-label="Įsiminti šį skelbimą">♥</button>' +
+    '</div>';
+
+  return '<article class="irasas' + (r.rezervuota ? ' rezerv' : '') + '">' +
+    foto +
+    '<div class="turinys">' +
+      '<div class="virsus">' +
+        '<p class="vietove">' + zona + '<span>' + vietosEil + '</span></p>' +
+        '<h2 class="vieta">' +
+          (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + pav + '</a>' : pav) +
+        '</h2>' +
+        '<div class="desine">' +
+          '<div class="kaina">' +
+            (r.sena_kaina ? '<span class="senakaina">' + esc(eur(r.sena_kaina)) + '</span>' : '') +
+            esc(eur(r.kaina)) + '<span class="permen">/mėn.</span></div>' +
+          '<div class="uzm2">' + esc(uzm2) + '</div>' +
+        '</div>' +
+      '</div>' +
+      '<ul class="savybes">' + sav.join("") + '</ul>' +
+      '<div class="apacia"><p class="saltinis">' + saltEil + '</p></div>' +
+    '</div>' +
+  '</article>';
+}
+
+// Trumpi faktai sarasams "Reikia peržiūrėti ranka" ir "Dingę": ten nuomos
+// skelbimui vien adreso neuztenka.
+function nuomosFaktai(r){
+  return [
+    r.kaina ? eur(r.kaina) + "/mėn." : "",
+    r.kambariai ? r.kambariai + " kamb." : "",
+    r.plotas ? skaicius(r.plotas) + " m²" : ""
+  ].filter(Boolean).join(", ");
+}
+// </tik-nuoma>
+
+// Kiek skelbimu slepia nuomos filtras "Kambarių nuo" (skaiciuoja
+// nuomosSuvestine). Pagal nutylejima rodoma nuo 3 kambariu, tad dvieju
+// kambariu butu be sios uzuominos nesimatytu visai - o ju daugiausia.
+var kambSlepia = 0;
+function kambSlepiamuTekstas(){
+  var vir = +S.kamb - 1;
+  if (!(vir >= KAMB_ZEMIAUSIAI)) return "";
+  return "su " + (vir === KAMB_ZEMIAUSIAI ? vir : KAMB_ZEMIAUSIAI + "–" + vir) + " kambariais";
+}
+function rodykIrMazesnius(){
+  S.kamb = String(KAMB_ZEMIAUSIAI);
+  sinchr();
+  piesk();
+}
+function pasleptuPastaba(trumpa){
+  var t = kambSlepia ? kambSlepiamuTekstas() : "";
+  if (!t) return null;
+  var p = document.createElement("p");
+  p.className = "pasleptaPastaba";
+  p.innerHTML = (trumpa
+    ? 'Rodoma nuo ' + esc(S.kamb) + ' kambarių; dar <b>' + kambSlepia + '</b> ' + esc(t) + '. '
+    : 'Filtras „Kambarių nuo ' + esc(S.kamb) + '“ slepia dar <b>' + kambSlepia + '</b> ' +
+      esc(namus(kambSlepia)) + ' ' + esc(t) + '. ') +
+    '<button type="button" class="tekstMygt">Rodyti ir juos</button>';
+  p.querySelector("button").addEventListener("click", rodykIrMazesnius);
+  return p;
+}
+// Pastaba saraso gale ir (telefone) virs saraso.
+function nuomosSarasoGalas(galas){
+  var virsus = document.getElementById("sarasoPradzia");
+  virsus.innerHTML = "";
+  var p = pasleptuPastaba(false);
+  if (!p) return;
+  galas.appendChild(p);
+  virsus.appendChild(pasleptuPastaba(true));
+}
 
 function pieskSarasa(){
   var box = document.getElementById("sarasas");
@@ -1387,15 +1853,16 @@ function pieskSarasa(){
 
   if (!paskutinis.length) {
     box.innerHTML =
-      '<p class="tuscia">Pagal šiuos filtrus namų nėra.<br>' +
+      '<p class="tuscia">Pagal šiuos filtrus ' + (REZ_NUOMA ? 'skelbimų' : 'namų') + ' nėra.<br>' +
       '<button type="button" class="daugiauMygt" id="valykTuscia">Išvalyti filtrus</button></p>';
     document.getElementById("valykTuscia").addEventListener("click", isvalyk);
+    if (REZ_NUOMA) nuomosSarasoGalas(galas);
     return;
   }
 
   var dalis = paskutinis.slice(0, rodoma);
   // Viena eilute vietoj 66 appendChild - naršyklė perpiešia karta.
-  box.innerHTML = dalis.map(kortele).join("");
+  box.innerHTML = dalis.map(REZ_NUOMA ? nuomosKortele : kortele).join("");
 
   if (paskutinis.length > rodoma) {
     var m = document.createElement("button");
@@ -1406,6 +1873,7 @@ function pieskSarasa(){
     m.addEventListener("click", function(){ rodoma += PORCIJA; pieskSarasa(); });
     galas.appendChild(m);
   }
+  if (REZ_NUOMA) nuomosSarasoGalas(galas);
 }
 
 // Sirdeles - viena klausykle visam sarasui, ne po viena kiekvienai kortelei.
@@ -1458,7 +1926,7 @@ function pieskDingusiusMegstamus(){
     var v = esc(s.vieta || id);
     return '<li>' +
       (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + v + '</a>' : v) +
-      (s.kaina ? ' — ' + esc(eur(s.kaina)) : '') +
+      (s.kaina ? ' — ' + esc(eur(s.kaina)) + (REZ_NUOMA ? '/mėn.' : '') : '') +
       (s.saltinis ? ' · ' + esc(s.saltinis) : '') +
       (s.kada ? ' · įsiminta ' + esc(s.kada) : '') +
       ' <button type="button" class="tekstMygt" data-nuimk="' + esc(id) + '">nuimti</button>' +
@@ -1481,7 +1949,8 @@ document.getElementById("kopijuokMegstamus").addEventListener("click", function(
     var s = SIRDELES[id] || {};
     return [id, s.vieta || "", s.kaina || "", s.url || ""].join(" | ");
   });
-  var t = "Įsiminti namai (" + eil.length + ")\n" + eil.join("\n");
+  var t = (REZ_NUOMA ? "Įsiminti nuomos skelbimai (" : "Įsiminti namai (") +
+          eil.length + ")\n" + eil.join("\n");
   var self = this;
   function pavyko(ok){
     self.textContent = ok ? "Nukopijuota ✓" : "Nepavyko nukopijuoti";
@@ -1523,17 +1992,7 @@ function pieskCipsus(){
   if (S.off.length) pridek("Vietovė: " + santrauka(), function(){
     perstatykOff([]); poPakeitimo();
   });
-  if (S.kaina)   pridek("Kaina iki " + eur(+S.kaina), function(){ S.kaina = ""; sinchr(); piesk(); });
-  if (S.bendra)  pridek("Su įrengimu iki " + eur(+S.bendra), function(){ S.bendra = ""; sinchr(); piesk(); });
-  if (S.plotas !== n.plotas) pridek("Plotas nuo " + S.plotas + " m²", function(){ S.plotas = n.plotas; sinchr(); piesk(); });
-  if (S.metai)   pridek("Statyta nuo " + S.metai, function(){ S.metai = ""; sinchr(); piesk(); });
-  if (S.kamb)    pridek("Kambarių nuo " + S.kamb, function(){ S.kamb = ""; sinchr(); piesk(); });
-  if (S.sklypas) pridek("Sklypas nuo " + S.sklypas + " a", function(){ S.sklypas = ""; sinchr(); piesk(); });
-  if (S.data)    pridek("Skelbimas nuo " + dataRiba(+S.data), function(){ S.data = ""; sinchr(); piesk(); });
-  if (S.tipai.length)     pridek("Tipas: " + S.tipai.join(", "), function(){ S.tipai = []; sinchr(); piesk(); });
-  if (S.apdailos.length)  pridek("Apdaila: " + S.apdailos.map(apdailosVardas).join(", "),
-                                 function(){ S.apdailos = []; sinchr(); piesk(); });
-  if (S.saltiniai.length) pridek("Šaltinis: " + S.saltiniai.join(", "), function(){ S.saltiniai = []; sinchr(); piesk(); });
+  if (REZ_NUOMA) nuomosCipsai(pridek, n); else pirkimoCipsai(pridek, n);
   if (S.rodyti) pridek({sirdis:"Tik mėgstami ♥", nauji:"Tik nauji", atpigo:"Tik atpigę"}[S.rodyti],
                        function(){ S.rodyti = ""; sinchr(); piesk(); });
 
@@ -1559,6 +2018,35 @@ function pieskCipsus(){
   }
 }
 
+// Kiekvienos skilties savi filtrai; `n` - numatytosios reiksmes.
+function pirkimoCipsai(pridek, n){
+  if (S.kaina)   pridek("Kaina iki " + eur(+S.kaina), function(){ S.kaina = ""; sinchr(); piesk(); });
+  if (S.bendra)  pridek("Su įrengimu iki " + eur(+S.bendra), function(){ S.bendra = ""; sinchr(); piesk(); });
+  if (S.plotas !== n.plotas) pridek("Plotas nuo " + S.plotas + " m²", function(){ S.plotas = n.plotas; sinchr(); piesk(); });
+  if (S.metai)   pridek("Statyta nuo " + S.metai, function(){ S.metai = ""; sinchr(); piesk(); });
+  if (S.kamb)    pridek("Kambarių nuo " + S.kamb, function(){ S.kamb = ""; sinchr(); piesk(); });
+  if (S.sklypas) pridek("Sklypas nuo " + S.sklypas + " a", function(){ S.sklypas = ""; sinchr(); piesk(); });
+  if (S.data)    pridek("Skelbimas nuo " + dataRiba(+S.data), function(){ S.data = ""; sinchr(); piesk(); });
+  if (S.tipai.length)     pridek("Tipas: " + S.tipai.join(", "), function(){ S.tipai = []; sinchr(); piesk(); });
+  if (S.apdailos.length)  pridek("Apdaila: " + S.apdailos.map(apdailosVardas).join(", "),
+                                 function(){ S.apdailos = []; sinchr(); piesk(); });
+  if (S.saltiniai.length) pridek("Šaltinis: " + S.saltiniai.join(", "), function(){ S.saltiniai = []; sinchr(); piesk(); });
+}
+
+var AUKSTU_VARDAI = {"1":"tik pirmas", ne1:"ne pirmas", iki3:"ne aukščiau 3", iki5:"ne aukščiau 5"};
+function nuomosCipsai(pridek, n){
+  if (S.kaina)   pridek("Kaina iki " + eur(+S.kaina) + "/mėn.", function(){ S.kaina = ""; sinchr(); piesk(); });
+  if (S.kamb !== n.kamb) pridek("Kambarių nuo " + S.kamb, function(){ S.kamb = n.kamb; sinchr(); piesk(); });
+  if (S.plotas)  pridek("Plotas nuo " + S.plotas + " m²", function(){ S.plotas = ""; sinchr(); piesk(); });
+  if (S.objektai.length)  pridek("Tipas: " + S.objektai.join(", "), function(){ S.objektai = []; sinchr(); piesk(); });
+  if (S.metai)   pridek("Statyta nuo " + S.metai, function(){ S.metai = ""; sinchr(); piesk(); });
+  if (S.data)    pridek("Matomas nuo " + dataRiba(+S.data), function(){ S.data = ""; sinchr(); piesk(); });
+  if (S.aukstas) pridek("Aukštas: " + (AUKSTU_VARDAI[S.aukstas] || S.aukstas), function(){ S.aukstas = ""; sinchr(); piesk(); });
+  if (S.baldai.length)    pridek("Baldai: " + S.baldai.map(function(x){ return x || "nenurodyta"; }).join(", "),
+                                 function(){ S.baldai = []; sinchr(); piesk(); });
+  if (S.saltiniai.length) pridek("Šaltinis: " + S.saltiniai.join(", "), function(){ S.saltiniai = []; sinchr(); piesk(); });
+}
+
 function isvalyk(){
   var laikini = {daugiau: S.daugiau, slepti: S.slepti};
   S = numatyta();
@@ -1581,6 +2069,17 @@ var GRUPIU = [
   {id: "gApdaila",   laukas: "apdaila",    busena: "apdailos",
    numatyta: "nezinoma", etiketes: APDAILOS_VARDAI},
   {id: "gSaltiniai", laukas: "saltinis",   busena: "saltiniai",
+   numatyta: "", etiketes: null}
+];
+// Nuoma: objekto rusis (butas, namas, kotedžas, namo dalis), saltinis ir
+// baldai. Reiksmes taip pat is duomenu - atsiradus pirmam namui, varnele
+// "namas" atsiras pati.
+if (REZ_NUOMA) GRUPIU = [
+  {id: "gnObjektai",  laukas: "objektas", busena: "objektai",
+   numatyta: "", etiketes: null},
+  {id: "gnSaltiniai", laukas: "saltinis", busena: "saltiniai",
+   numatyta: "", etiketes: null},
+  {id: "gnBaldai",    laukas: "baldai",   busena: "baldai",
    numatyta: "", etiketes: null}
 ];
 var VARNELES = {};   // busena -> {reiksme -> {input, kiek}}
@@ -1636,16 +2135,23 @@ function atnaujinkVarneles(){
 
 // ============================================================ sinchronizacija
 
+// Kuris būsenos laukas kurį valdiklį atitinka. Kiekviena skiltis turi savo
+// pasirinkimo laukus (pardavimo - f..., nuomos - n...); "Rodyti" - bendras.
+var VALDIKLIAI = {
+  kaina: "fKaina", bendra: "fBendra", plotas: "fPlotas", metai: "fMetai",
+  kamb: "fKamb", sklypas: "fSklypas", data: "fData",
+  rikiuoti: "fRikiuoti", rodyti: "fRodyti"
+};
+if (REZ_NUOMA) VALDIKLIAI = {
+  kaina: "nKaina", kamb: "nKamb", plotas: "nPlotas", metai: "nMetai",
+  data: "nData", aukstas: "nAukstas",
+  rikiuoti: "nRikiuoti", rodyti: "fRodyti"
+};
+
 function sinchr(){
-  document.getElementById("fKaina").value    = S.kaina;
-  document.getElementById("fBendra").value   = S.bendra;
-  document.getElementById("fPlotas").value   = S.plotas;
-  document.getElementById("fMetai").value    = S.metai;
-  document.getElementById("fKamb").value     = S.kamb;
-  document.getElementById("fSklypas").value  = S.sklypas;
-  document.getElementById("fData").value     = S.data;
-  document.getElementById("fRikiuoti").value = S.rikiuoti;
-  document.getElementById("fRodyti").value   = S.rodyti;
+  Object.keys(VALDIKLIAI).forEach(function(k){
+    document.getElementById(VALDIKLIAI[k]).value = S[k];
+  });
   document.getElementById("daugiau").hidden  = !S.daugiau;
   document.getElementById("vietSlepti").checked = S.slepti;
 }
@@ -1678,6 +2184,7 @@ function piesk(){
   for (var j = 0; j < paskutinis.length; j++) if (paskutinis[j].telpa) telpa++;
   document.getElementById("kiekTelpa").textContent =
     paskutinis.length ? "iš jų " + telpa + " telpa į " + eur(BIUDZETAS) : "";
+  if (REZ_NUOMA) nuomosSuvestine();
 
   var mygt = document.getElementById("vietMygt");
   mygt.textContent = santrauka();
@@ -1702,6 +2209,28 @@ function piesk(){
   irasykBusena();
 }
 
+// Nuomos skilties eilute po skaiciumi ("iš jų N rezervuoti") ir uzuomina
+// salia filtro "Kambarių nuo": kiek skelbimu jis slepia. Skaiciuojama taip
+// pat kaip skaiciai prie varneliu - kiek ATSIRASTU filtra atlaisvinus, kai
+// visi kiti filtrai lieka kaip yra.
+function nuomosSuvestine(){
+  var rez = 0;
+  for (var i = 0; i < paskutinis.length; i++) if (paskutinis[i].rezervuota) rez++;
+  var d = rez % 10, dd = rez % 100;
+  document.getElementById("kiekTelpa").textContent = !rez ? "" :
+    "iš jų " + rez + ((d === 1 && dd !== 11) ? " rezervuotas"
+                      : (d === 0 || (dd >= 11 && dd <= 19)) ? " rezervuotų" : " rezervuoti");
+
+  kambSlepia = 0;
+  for (var j = 0; j < SK.length; j++) {
+    if (!TESTAI.kamb(SK[j]) && praeina(SK[j], "kamb")) kambSlepia++;
+  }
+  var t = kambSlepia ? kambSlepiamuTekstas() : "";
+  var m = document.getElementById("kambUzuomina");
+  m.hidden = !t;
+  m.textContent = t ? "dar " + kambSlepia + " " + t : "";
+}
+
 // ============================================================ klausyklės
 
 function susiek(id, laukas){
@@ -1710,15 +2239,30 @@ function susiek(id, laukas){
     piesk();
   });
 }
-susiek("fKaina", "kaina");
-susiek("fBendra", "bendra");
-susiek("fPlotas", "plotas");
-susiek("fMetai", "metai");
-susiek("fKamb", "kamb");
-susiek("fSklypas", "sklypas");
-susiek("fData", "data");
-susiek("fRikiuoti", "rikiuoti");
-susiek("fRodyti", "rodyti");
+Object.keys(VALDIKLIAI).forEach(function(k){ susiek(VALDIKLIAI[k], k); });
+
+// Nuomos valdikliai, kuriu reiksmes priklauso nuo nuoma.js kriteriju
+// (config.yaml blokas "nuoma"), o ne surasytos puslapyje.
+(function nuomosValdikliai(){
+  if (!REZ_NUOMA) return;
+  var i, h = "";
+  // Kaina iki: kas 100 EUR nuo 600 iki variklio ribos; pati riba = "visi".
+  var iki = +KRIT.kaina_iki || 1000;
+  for (i = 600; i < iki; i += 100) h += '<option value="' + i + '">' + i + ' €/mėn.</option>';
+  document.getElementById("nKaina").innerHTML =
+    h + '<option value="">' + esc(iki) + ' €/mėn.</option>';
+  // Kambarių nuo: nuo maziausio renkamo (2) bent iki 4.
+  h = "";
+  for (i = KAMB_ZEMIAUSIAI; i <= Math.max(4, +KAMB_NUO); i++) {
+    h += '<option value="' + i + '">' + i + '</option>';
+  }
+  document.getElementById("nKamb").innerHTML = h;
+  document.getElementById("kambUzuomina").addEventListener("click", rodykIrMazesnius);
+  // Baldu filtras - tik kai duomenyse apie juos kas nors yra.
+  document.getElementById("gnBalduGrupe").hidden =
+    !SK.some(function(x){ return !!x.baldai; });
+  document.getElementById("megstamiMygt").title = "Rodyti tik įsimintus skelbimus";
+})();
 
 // --- telefono filtrų juosta
 // Telefone visi valdikliai uzima 373 px is 823 px ekrano, o dar 170 px
@@ -1803,7 +2347,9 @@ document.getElementById("sparcios").addEventListener("click", function(e){
   document.getElementById("sarasasPat").innerHTML = pat.map(function(r){
     var u = saugusUrl(r.url);
     var v = esc(r.vieta || r.pavadinimas || "—");
+    var faktai = REZ_NUOMA ? nuomosFaktai(r) : "";
     return '<li>' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + v + '</a>' : v) +
+           (faktai ? ' — ' + esc(faktai) : '') +
            ' — ' + esc(r.atmesta || "") + '</li>';
   }).join("");
 
@@ -1812,15 +2358,26 @@ document.getElementById("sparcios").addEventListener("click", function(e){
     document.getElementById("dingeBlokas").hidden = false;
     document.getElementById("kiekDinge").textContent = din.length;
     document.getElementById("sarasasDinge").innerHTML = din.map(function(r){
-      return '<li>' + esc(r.vieta || r.pavadinimas || "—") + ' — ' + esc(eur(r.kaina)) +
+      return '<li>' + esc(r.vieta || r.pavadinimas || "—") + ' — ' +
+             esc(REZ_NUOMA ? nuomosFaktai(r) : eur(r.kaina)) +
              ' (nebeskelbiama nuo ' + esc(r.dinge || "—") + ')</li>';
     }).join("");
   }
 
+  // Variklis busenas raso be lietuvisku raidziu - cia jos paverciamos
+  // skaitomu tekstu. Nezinoma busena rodoma tokia, kokia atejo.
+  var BUSENU_ZODZIAI = {
+    "is atminties": "iš paskutinio atnaujinimo",
+    "draudziama": "neskaitomas (svetainė draudžia)",
+    "isjungtas": "išjungtas",
+    "mires": "neveikia",
+    "neatsako": "neatsakė",
+    "nera parserio": "neprijungtas"
+  };
   var sv = D.saltiniu_sveikata || {};
   var eil = Object.keys(sv).map(function(k){
     var v = sv[k] || {};
-    return '<tr><td>' + esc(k.replace(/_/g, ".")) + '</td><td>' + esc(v.statusas || "—") +
+    return '<tr><td>' + esc(k.replace(/_/g, ".")) + '</td><td>' + esc(BUSENU_ZODZIAI[v.statusas] || v.statusas || "—") +
            '</td><td>' + esc(v.rasta || 0) + ' skelbimų</td><td>' +
            esc(v.klaida || "") + '</td></tr>';
   }).join("");
@@ -1830,7 +2387,7 @@ document.getElementById("sparcios").addEventListener("click", function(e){
 
 // Antrasteje du gabalai: pirmas matomas visada, antras telefone
 // paslepiamas (.metaIlgas) - kitaip vien antraste suvalgo pusę ekrano.
-document.getElementById("antraste").innerHTML =
+var antrastesHtml =
   "Atnaujinta " + esc(D.atnaujinta || "—") +
   '<span class="metaIlgas">' +
     " · biudžetas " + esc(eur(BIUDZETAS)) + " su įrengimu" +
@@ -1843,7 +2400,48 @@ document.getElementById("antraste").innerHTML =
     ? " · " + esc(D.neveike.join(", ")) + " neatsakė, " +
       esc(D.statistika.neatnaujinta) + " namai rodomi neatnaujinti" : "");
 
+// Nuomos skilties antraste: tie patys du gabalai, tik savi kriterijai.
+function nuomosAntraste(){
+  if (!NUOMA_YRA) return "Nuomos duomenų dar nėra";
+  var st = D.statistika || {};
+  return "Atnaujinta " + esc(D.atnaujinta || "—") +
+    '<span class="metaIlgas">' +
+      " · ilgalaikė nuoma iki " + esc(eur(+KRIT.kaina_iki || 1000)) + " per mėnesį" +
+      " · nuo " + esc(KAMB_ZEMIAUSIAI) + " kambarių" +
+    '</span>' +
+    (st.nauji ? " · " + esc(st.nauji) + " nauji" : "") +
+    (st.neatnaujinta && D.neveike
+      ? " · " + esc(D.neveike.join(", ")) + " neatsakė, " +
+        esc(st.neatnaujinta) + " skelbimai rodomi neatnaujinti" : "");
+}
+if (REZ_NUOMA) antrastesHtml = nuomosAntraste();
+document.getElementById("antraste").innerHTML = antrastesHtml;
+
+// Perjungiklis: nuorodos i ta pati puslapi su kita skiltimi (filtrai adrese
+// po # priklauso skilciai, todel perjungiant nepernesami - kiekviena skiltis
+// savo filtrus atsimena pati) ir kiekvienos skilties atnaujinimo data.
+(function skiltys(){
+  var p = document.getElementById("skPirkti"), n = document.getElementById("skNuoma");
+  p.href = location.pathname;
+  n.href = location.pathname + "?skiltis=nuoma";
+  (REZ_NUOMA ? n : p).setAttribute("aria-current", "page");
+  document.getElementById("skPirktiData").textContent =
+    PIRKTI_D.atnaujinta ? "atnaujinta " + PIRKTI_D.atnaujinta : "duomenų nėra";
+  document.getElementById("skNuomaData").textContent =
+    NUOMA_YRA ? "atnaujinta " + (NUOMOS_D.atnaujinta || "—") : "duomenų dar nėra";
+  if (REZ_NUOMA) document.title = "Nuomos paieška — Klaipėda ir rajonas";
+})();
+
 // ============================================================ startas
+
+// nuoma.js dar nera arba jis tuscias: filtru ir saraso nera ko rodyti.
+// Pardavimo skilties tai neliecia - ji skaito tik duomenys.js.
+if (REZ_NUOMA && !NUOMA_YRA) {
+  document.getElementById("sarasas").innerHTML =
+    '<p class="tuscia">Nuomos duomenų dar nėra.<br>' +
+    'Jie atsiras po artimiausio savaitinio atnaujinimo.</p>';
+  return;
+}
 
 busenaIsAtminties();
 busenaIsAdreso();
