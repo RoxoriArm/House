@@ -1,6 +1,6 @@
 // Sugeneruota automatiskai. Ranka neredaguoti.
 window.DUOMENYS = {
- "atnaujinta": "2026-12-26 23:22",
+ "atnaujinta": "2026-12-29 12:24",
  "kriterijai": {
   "biudzetas": 200000,
   "min_plotas": 90,
@@ -22,16 +22,16 @@ window.DUOMENYS = {
   "Judrėnų": "D"
  },
  "statistika": {
-  "surinkta": 767,
-  "tinka": 331,
+  "surinkta": 765,
+  "tinka": 330,
   "atmesta": 273,
-  "patikrinti": 3,
+  "patikrinti": 2,
   "telpa_i_biudzeta": 197,
   "uzklausu": 0,
-  "nauji": 96,
+  "nauji": 95,
   "nauji_si_karta": 0,
   "atpigo": 0,
-  "pabrango": 1,
+  "pabrango": 0,
   "atpigo_zyma": 4,
   "pabrango_zyma": 5,
   "dinge": 1,
@@ -47,7 +47,7 @@ window.DUOMENYS = {
   "rinka_lt": {
    "statusas": "is atminties",
    "rasta": 42,
-   "amzius_val": 1.6,
+   "amzius_val": 0.2,
    "buvo": 42
   },
   "capital_lt": {
@@ -57,7 +57,7 @@ window.DUOMENYS = {
   "rutosnt_lt": {
    "statusas": "is atminties",
    "rasta": 120,
-   "amzius_val": 1.6,
+   "amzius_val": 0.1,
    "buvo": 120
   },
   "alio_lt": {
@@ -66,9 +66,9 @@ window.DUOMENYS = {
   },
   "domoplius_lt": {
    "statusas": "is atminties",
-   "rasta": 216,
-   "amzius_val": 1.6,
-   "buvo": 216
+   "rasta": 214,
+   "amzius_val": 0.1,
+   "buvo": 214
   },
   "nekilnojamasturtas_lt": {
    "statusas": "mires",
@@ -77,25 +77,25 @@ window.DUOMENYS = {
   "kampas_lt": {
    "statusas": "is atminties",
    "rasta": 108,
-   "amzius_val": 1.6,
+   "amzius_val": 0.2,
    "buvo": 108
   },
   "inreal_lt": {
    "statusas": "is atminties",
    "rasta": 2,
-   "amzius_val": 1.6,
+   "amzius_val": 0.2,
    "buvo": 2
   },
   "ntportalas_lt": {
    "statusas": "is atminties",
    "rasta": 31,
-   "amzius_val": 1.6,
+   "amzius_val": 0.2,
    "buvo": 31
   },
   "ltestate_lt": {
    "statusas": "is atminties",
    "rasta": 2,
-   "amzius_val": 1.6,
+   "amzius_val": 0.2,
    "buvo": 2
   },
   "ober_haus_lt": {
@@ -109,48 +109,48 @@ window.DUOMENYS = {
   },
   "nt6_lt": {
    "statusas": "naršyklė",
-   "rasta": 3,
-   "skaityta": "2026-12-26"
+   "rasta": 2,
+   "skaityta": "2026-12-29"
   },
   "realu_lt": {
    "statusas": "naršyklė",
-   "rasta": 186,
-   "skaityta": "2026-12-26"
+   "rasta": 187,
+   "skaityta": "2026-12-29"
   },
   "turtovizija_lt": {
    "statusas": "naršyklė",
    "rasta": 22,
-   "skaityta": "2026-12-26"
+   "skaityta": "2026-12-29"
   },
   "vakarunt_lt": {
    "statusas": "naršyklė",
    "rasta": 8,
-   "skaityta": "2026-12-26"
+   "skaityta": "2026-12-29"
   },
   "pamario_nt_lt": {
    "statusas": "naršyklė",
    "rasta": 4,
-   "skaityta": "2026-12-26"
+   "skaityta": "2026-12-29"
   },
   "aidila_lt": {
    "statusas": "naršyklė",
    "rasta": 1,
-   "skaityta": "2026-12-26"
+   "skaityta": "2026-12-29"
   },
   "baltus_lt": {
    "statusas": "naršyklė",
    "rasta": 5,
-   "skaityta": "2026-12-26"
+   "skaityta": "2026-12-29"
   },
   "savasbustas_lt": {
    "statusas": "naršyklė",
    "rasta": 1,
-   "skaityta": "2026-12-26"
+   "skaityta": "2026-12-29"
   },
   "ntmarket_lt": {
    "statusas": "naršyklė",
    "rasta": 0,
-   "skaityta": "2026-12-26"
+   "skaityta": "2026-12-29"
   }
  },
  "tinklo_sveikata": {},
@@ -661,7 +661,7 @@ window.DUOMENYS = {
    "kaina": 198000.0,
    "plotas": 130.0,
    "sklypas": 5.0,
-   "nuotrauka": "https://i.kampas.lt/images/2026/12/10/63446165_800x500.jpg",
+   "nuotrauka": "https://i.kampas.lt/images/2026/12/10/63446163_800x500.jpg",
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
@@ -2575,6 +2575,45 @@ window.DUOMENYS = {
    "balas": 65,
    "data_nezinoma": true,
    "pirma_karta": "2026-09-21"
+  },
+  {
+   "id": "kampas-1065033",
+   "saltinis": "kampas.lt",
+   "url": "https://www.kampas.lt/skelbimai/namas-klaipedos-rajone-kalotes-k-toves-g-parduodami-a-energines-klases-dvibuciai-1065033",
+   "pavadinimas": "Klaipėdos r. sav., Kalotė, Tovės g.",
+   "vieta": "Klaipėdos r. sav., Kalotė, Tovės g.",
+   "kaina": 199000.0,
+   "plotas": 93.0,
+   "sklypas": 4.0,
+   "kambariai": 4.0,
+   "metai": 2026.0,
+   "nuotrauka": "https://i.kampas.lt/images/2026/12/23/63491540_800x500.jpg",
+   "zona": "C",
+   "zonos_aprasas": "Artimiausias rajonas",
+   "teritorija": "rajonas",
+   "seniunija": "Kretingalės",
+   "gyvenviete": "Kalotė",
+   "namo_tipas": "atskiras namas",
+   "apdaila": "daline",
+   "irengimo_samata": 0,
+   "bendra_kaina": 199000.0,
+   "telpa": true,
+   "balas": 65,
+   "metai_nezinomi": true,
+   "data_nezinoma": true,
+   "zyma": "PABRANGO",
+   "pirma_karta": "2026-09-21",
+   "sena_kaina": 185000.0,
+   "kaina_nuo": "2026-12-26",
+   "kitur": [
+    {
+     "saltinis": "realu.lt",
+     "url": "https://www.realu.lt/parduodamas-namas-toves-g-kalotes-k-klaipedos-r-sav-93-00-m-ploto-4-kambariai-realu217434"
+    }
+   ],
+   "sujungti_id": [
+    "realu-217434"
+   ]
   },
   {
    "id": "aruodas-1818042",
@@ -5173,34 +5212,6 @@ window.DUOMENYS = {
    "pirma_karta": "2026-09-21"
   },
   {
-   "id": "kampas-1065033",
-   "saltinis": "kampas.lt",
-   "url": "https://www.kampas.lt/skelbimai/namas-klaipedos-rajone-kalotes-k-toves-g-parduodami-a-energines-klases-dvibuciai-1065033",
-   "pavadinimas": "Klaipėdos r. sav., Kalotė, Tovės g.",
-   "vieta": "Klaipėdos r. sav., Kalotė, Tovės g.",
-   "kaina": 199000.0,
-   "plotas": 93.0,
-   "sklypas": 4.0,
-   "nuotrauka": "https://i.kampas.lt/images/2026/12/23/63491540_800x500.jpg",
-   "zona": "C",
-   "zonos_aprasas": "Artimiausias rajonas",
-   "teritorija": "rajonas",
-   "seniunija": "Kretingalės",
-   "gyvenviete": "Kalotė",
-   "namo_tipas": "atskiras namas",
-   "apdaila": "nezinoma",
-   "irengimo_samata": 0,
-   "bendra_kaina": 199000.0,
-   "telpa": true,
-   "balas": 50,
-   "metai_nezinomi": true,
-   "data_nezinoma": true,
-   "zyma": "PABRANGO",
-   "pirma_karta": "2026-09-21",
-   "sena_kaina": 185000.0,
-   "kaina_nuo": "2026-12-26"
-  },
-  {
    "id": "realu-156867",
    "saltinis": "realu.lt",
    "url": "https://www.realu.lt/parduodamas-namas-simku-k-klaipedos-r-sav-109-m2-ploto-1-aukstai-realu156867",
@@ -5773,17 +5784,16 @@ window.DUOMENYS = {
    ]
   },
   {
-   "id": "domoplius-8793373",
-   "saltinis": "domoplius.lt",
-   "url": "https://domoplius.lt/skelbimai/parduodamas-gyvenamasis-namas-klaipedos-r-sav-truseliuose-silininku-g-8793373.html",
-   "pavadinimas": "Gyvenamasis namas Klaipėdos r. sav., Trušeliuose, Šilininkų g.",
-   "vieta": "Gyvenamasis namas Klaipėdos r. sav., Trušeliuose, Šilininkų g.",
+   "id": "realu-229568",
+   "saltinis": "realu.lt",
+   "url": "https://www.realu.lt/parduodamas-namas-silininku-g-truseliu-k-klaipedos-r-sav-90-00-m-ploto-4-kambariai-realu229568",
+   "pavadinimas": "Šilininkų g., Trušelių k., Klaipėdos r. sav.",
+   "vieta": "Šilininkų g., Trušelių k., Klaipėdos r. sav.",
    "kaina": 218000.0,
    "plotas": 90.0,
-   "sklypas": 1.79,
    "kambariai": 4.0,
    "metai": 2026.0,
-   "nuotrauka": "https://domoplius.lt/storage/image-cache/listing-cards/8793/8793373-main-153856030-1796623136-e176c08211f7a999-b239a8f424a3-c33990c84d1d.webp",
+   "nuotrauka": "https://www.realu.lt/image/cachewebp/estates/2026/10/07/estate_229568/parduodamas-namas-silininku-g-truseliu-k-klaipedos-r-sav-90-00-m-ploto-4-kambariai_11763585-crop-467x337.webp",
    "zona": "B",
    "zonos_aprasas": "Sendvario seniūnija",
    "teritorija": "rajonas",
@@ -5799,16 +5809,7 @@ window.DUOMENYS = {
    "zyma": "ATPIGO",
    "pirma_karta": "2026-09-21",
    "sena_kaina": 229000.0,
-   "kaina_nuo": "2026-12-22",
-   "kitur": [
-    {
-     "saltinis": "realu.lt",
-     "url": "https://www.realu.lt/parduodamas-namas-silininku-g-truseliu-k-klaipedos-r-sav-90-00-m-ploto-4-kambariai-realu229568"
-    }
-   ],
-   "sujungti_id": [
-    "realu-229568"
-   ]
+   "kaina_nuo": "2026-12-22"
   },
   {
    "id": "domoplius-8783386",
@@ -7357,7 +7358,7 @@ window.DUOMENYS = {
    "kaina": 232000.0,
    "plotas": 196.0,
    "sklypas": 7.0,
-   "nuotrauka": "https://i.kampas.lt/images/2026/12/10/63446199_800x500.jpg",
+   "nuotrauka": "https://i.kampas.lt/images/2026/12/10/63446205_800x500.jpg",
    "zona": "B",
    "zonos_aprasas": "Sendvario seniūnija",
    "teritorija": "rajonas",
@@ -7613,32 +7614,6 @@ window.DUOMENYS = {
    "naujas_nuo": "2026-12-22"
   },
   {
-   "id": "domoplius-8793004",
-   "saltinis": "domoplius.lt",
-   "url": "https://domoplius.lt/skelbimai/parduodamas-gyvenamasis-namas-klaipedos-r-sav-truseliuose-silininku-g-8793004.html",
-   "pavadinimas": "Gyvenamasis namas Klaipėdos r. sav., Trušeliuose, Šilininkų g.",
-   "vieta": "Gyvenamasis namas Klaipėdos r. sav., Trušeliuose, Šilininkų g.",
-   "kaina": 249000.0,
-   "plotas": 90.0,
-   "sklypas": 1.79,
-   "metai": 2026.0,
-   "nuotrauka": "https://domoplius.lt/storage/image-cache/listing-cards/8793/8793004-main-151255585-1789718597-c77cc2927dfe865a-be17d48e0db1-c33990c84d1d.webp",
-   "zona": "B",
-   "zonos_aprasas": "Sendvario seniūnija",
-   "teritorija": "rajonas",
-   "seniunija": "Sendvario",
-   "gyvenviete": "Trušeliai",
-   "namo_tipas": "atskiras namas",
-   "apdaila": "nezinoma",
-   "irengimo_samata": 0,
-   "bendra_kaina": 249000.0,
-   "balas": 40,
-   "data_nezinoma": true,
-   "zyma": "NAUJAS",
-   "pirma_karta": "2026-12-22",
-   "naujas_nuo": "2026-12-22"
-  },
-  {
    "id": "domoplius-8801758",
    "saltinis": "domoplius.lt",
    "url": "https://domoplius.lt/skelbimai/parduodamas-gyvenamasis-namas-klaipedos-r-sav-mazuriskiuose-kupoliu-g-8801758.html",
@@ -7673,7 +7648,7 @@ window.DUOMENYS = {
    "kaina": 250000.0,
    "plotas": 250.0,
    "sklypas": 2.0,
-   "nuotrauka": "https://i.kampas.lt/images/2026/12/10/63446275_800x500.jpg",
+   "nuotrauka": "https://i.kampas.lt/images/2026/12/10/63446270_800x500.jpg",
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
@@ -9574,7 +9549,7 @@ window.DUOMENYS = {
    "kaina": 250000.0,
    "plotas": 242.0,
    "sklypas": 15.0,
-   "nuotrauka": "https://i.kampas.lt/images/2026/12/10/63446181_800x500.jpg",
+   "nuotrauka": "https://i.kampas.lt/images/2026/12/10/63446190_800x500.jpg",
    "zona": "C",
    "zonos_aprasas": "Artimiausias rajonas",
    "teritorija": "rajonas",
@@ -10007,49 +9982,35 @@ window.DUOMENYS = {
    "nuotrauka": "https://ntportalas.lt/images/objphoto/min/min_ntxml100924df584b91bf6a20c390e009386ac_28176gijoneda-4th--12753506.jpg",
    "data": "2026-07-27",
    "atmesta": "vietovė neatpažinta - pridėk į vietoves.yaml"
-  },
-  {
-   "id": "nt6-sodas-klaipedoje-vos-10-min-iki-akropolio",
-   "saltinis": "nt6.lt",
-   "url": "https://nt6.lt/skelbimas/sodas-klaipedoje-vos-10-min-iki-akropolio",
-   "pavadinimas": "SODAS KLAIPĖDOJE, VOS 10 MIN IKI AKROPOLIO Klaipėdos raj.",
-   "vieta": "59 000 € SODAS KLAIPĖDOJE, VOS 10 MIN IKI AKROPOLIO Klaipėdos raj. 5 475",
-   "kaina": 59000.0,
-   "nuotrauka": "https://nt6.lt/storage/uploads/ads/large/2026/09/skelbimas_ad_53954a_1788783224.webp",
-   "zona": "C",
-   "zonos_aprasas": "Artimiausias rajonas",
-   "teritorija": "rajonas",
-   "vietove_nepatikslinta": true,
-   "atmesta": "plotas nenurodytas"
   }
  ],
  "dinge": [
   {
-   "id": "realu-231176",
-   "saltinis": "realu.lt",
-   "url": "https://www.realu.lt/parduodamas-namas-kranto-g-kiskenu-k-klaipedos-r-sav-103-91-m2-ploto-2-aukstai-realu231176",
-   "pavadinimas": "Kranto g., Kiškėnų k., Klaipėdos r. sav.",
-   "vieta": "Kranto g., Kiškėnų k., Klaipėdos r. sav.",
-   "kaina": 46000.0,
-   "plotas": 103.91,
-   "sklypas": 6.82,
-   "kambariai": 3.0,
-   "metai": 1988.0,
-   "nuotrauka": "https://www.realu.lt/image/cachewebp/estates/2026/10/21/estate_231176/parduodamas-namas-kranto-g-kiskenu-k-klaipedos-r-sav-103-91-m2-ploto-2-aukstai_11635795-crop-467x337.webp",
-   "zona": "C",
-   "zonos_aprasas": "Artimiausias rajonas",
+   "id": "domoplius-8793004",
+   "saltinis": "domoplius.lt",
+   "url": "https://domoplius.lt/skelbimai/parduodamas-gyvenamasis-namas-klaipedos-r-sav-truseliuose-silininku-g-8793004.html",
+   "pavadinimas": "Gyvenamasis namas Klaipėdos r. sav., Trušeliuose, Šilininkų g.",
+   "vieta": "Gyvenamasis namas Klaipėdos r. sav., Trušeliuose, Šilininkų g.",
+   "kaina": 249000.0,
+   "plotas": 90.0,
+   "sklypas": 1.79,
+   "metai": 2026.0,
+   "nuotrauka": "https://domoplius.lt/storage/image-cache/listing-cards/8793/8793004-main-151255585-1789718597-c77cc2927dfe865a-be17d48e0db1-c33990c84d1d.webp",
+   "zona": "B",
+   "zonos_aprasas": "Sendvario seniūnija",
    "teritorija": "rajonas",
-   "seniunija": "Dovilų",
-   "gyvenviete": "Kiškėnai",
+   "seniunija": "Sendvario",
+   "gyvenviete": "Trušeliai",
    "namo_tipas": "atskiras namas",
-   "apdaila": "neirengtas",
+   "apdaila": "nezinoma",
    "irengimo_samata": 0,
-   "bendra_kaina": 46000.0,
-   "telpa": true,
-   "balas": 58,
+   "bendra_kaina": 249000.0,
+   "balas": 40,
    "data_nezinoma": true,
+   "zyma": "NAUJAS",
    "pirma_karta": "2026-12-22",
-   "dinge": "2026-12-26"
+   "naujas_nuo": "2026-12-22",
+   "dinge": "2026-12-29"
   }
  ],
  "neveike": [

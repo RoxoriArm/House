@@ -1,6 +1,6 @@
 // Sugeneruota automatiskai. Ranka neredaguoti.
 window.NUOMA = {
- "atnaujinta": "2026-12-26 23:22",
+ "atnaujinta": "2026-12-29 12:24",
  "kriterijai": {
   "kaina_iki": 1000,
   "kambariu_nuo": 2,
@@ -23,10 +23,10 @@ window.NUOMA = {
  },
  "statistika": {
   "surinkta": 162,
-  "tinka": 77,
-  "atmesta": 64,
+  "tinka": 76,
+  "atmesta": 65,
   "patikrinti": 2,
-  "trys_ir_daugiau": 20,
+  "trys_ir_daugiau": 19,
   "rezervuota": 4,
   "uzklausu": 0,
   "nauji": 0,
@@ -35,27 +35,27 @@ window.NUOMA = {
   "pabrango": 0,
   "atpigo_zyma": 0,
   "pabrango_zyma": 0,
-  "dinge": 0,
+  "dinge": 1,
   "uzsaldyta": 0,
   "neatnaujinta": 0
  },
  "saltiniu_sveikata": {
   "domoplius_lt": {
    "statusas": "is atminties",
-   "rasta": 93,
-   "amzius_val": 1.6,
-   "buvo": 93
+   "rasta": 94,
+   "amzius_val": 0.1,
+   "buvo": 94
   },
   "kampas_lt": {
    "statusas": "is atminties",
-   "rasta": 35,
-   "amzius_val": 1.6,
-   "buvo": 35
+   "rasta": 34,
+   "amzius_val": 0.1,
+   "buvo": 34
   },
   "realu_lt": {
    "statusas": "naršyklė",
    "rasta": 34,
-   "skaityta": "2026-12-26"
+   "skaityta": "2026-12-29"
   }
  },
  "tinklo_sveikata": {},
@@ -290,7 +290,7 @@ window.NUOMA = {
    "kambariai": 3,
    "aukstas": 2,
    "aukstu": 12,
-   "nuotrauka": "https://i.kampas.lt/images/2026/12/10/63446241_800x500.jpg",
+   "nuotrauka": "https://i.kampas.lt/images/2026/12/10/63446243_800x500.jpg",
    "zona": "A",
    "zonos_aprasas": "Klaipėdos miestas",
    "teritorija": "miestas",
@@ -381,27 +381,6 @@ window.NUOMA = {
    "vietove_nepatikslinta": true,
    "objektas": "butas",
    "balas": 65,
-   "data_nezinoma": true,
-   "pirma_karta": "2026-12-26"
-  },
-  {
-   "id": "kampas-1074036",
-   "saltinis": "kampas.lt",
-   "url": "https://www.kampas.lt/skelbimai/buto-nuoma-klaipedoje-senamiestis-turgaus-g-nuomojamas-sviesus-ir-erdvus-3-kambariu-1074036",
-   "pavadinimas": "Klaipėda, Senamiestis, Turgaus g.",
-   "vieta": "Klaipėdos m., Senamiestis, Turgaus g.",
-   "kaina": 800.0,
-   "plotas": 76.0,
-   "kambariai": 3,
-   "aukstas": 3,
-   "aukstu": 4,
-   "nuotrauka": "https://i.kampas.lt/images/2026/09/24/63088710_600x450.jpg",
-   "zona": "A",
-   "zonos_aprasas": "Klaipėdos miestas",
-   "teritorija": "miestas",
-   "gyvenviete": "Senamiestis",
-   "objektas": "butas",
-   "balas": 60,
    "data_nezinoma": true,
    "pirma_karta": "2026-12-26"
   },
@@ -1881,5 +1860,28 @@ window.NUOMA = {
    "atmesta": "kambarių skaičius nenurodytas"
   }
  ],
- "dinge": []
+ "dinge": [
+  {
+   "id": "kampas-1074036",
+   "saltinis": "kampas.lt",
+   "url": "https://www.kampas.lt/skelbimai/buto-nuoma-klaipedoje-senamiestis-turgaus-g-nuomojamas-sviesus-ir-erdvus-3-kambariu-1074036",
+   "pavadinimas": "Klaipėda, Senamiestis, Turgaus g.",
+   "vieta": "Klaipėdos m., Senamiestis, Turgaus g.",
+   "kaina": 800.0,
+   "plotas": 76.0,
+   "kambariai": 3,
+   "aukstas": 3,
+   "aukstu": 4,
+   "nuotrauka": "https://i.kampas.lt/images/2026/09/24/63088710_600x450.jpg",
+   "zona": "A",
+   "zonos_aprasas": "Klaipėdos miestas",
+   "teritorija": "miestas",
+   "gyvenviete": "Senamiestis",
+   "objektas": "butas",
+   "balas": 60,
+   "data_nezinoma": true,
+   "pirma_karta": "2026-12-26",
+   "dinge": "2026-12-29"
+  }
+ ]
 };
